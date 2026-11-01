@@ -1,0 +1,1457 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miko Software Services LLP</title>
+
+    <meta name="description" content="Miko Software Services LLP - Premium Software Development Company">
+    <meta name="keywords" content="Software Development, Flutter, Laravel, CodeIgniter, Mobile App, Website Development">
+    <meta name="author" content="Miko Software Services LLP">
+
+    <link href="assets/images/favicon.ico" type="image/x-icon" rel="icon" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.0/jquery.min.js"></script>
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { primary: '#ee2e36', secondary: '#29339B', tertiary: '#74A4BC' },
+                }
+            }
+        }
+    </script>
+</head>
+<body>
+
+    <nav class="bg-white sticky top-0 z-40 shadow-sm">
+        <div class="w-full lg:max-w-7xl mx-auto">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center gap-4">
+                    <button id="mobile-menu-open" class="md:hidden text-gray-600 hover:text-gray-900 focus:outline-none p-1" aria-label="Open Menu">
+                        <i class="ri-menu-line text-2xl"></i>
+                    </button>
+                    <img src="assets/images/logo.webp" class="w-24" alt="">
+                </div>
+
+                <div class="hidden md:flex items-center space-x-8 h-full">
+                    <a href="index.html" class="text-gray-600 hover:text-indigo-600 transition">Home</a>
+
+                    <div class="group h-full flex items-center">
+                        <a href="digital.html" class="flex items-center gap-1 text-gray-600 group-hover:text-indigo-600 h-full cursor-pointer">
+                            Digital
+                            <svg class="w-3 h-3 transition-transform group-hover:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </a>
+                        <div class="absolute top-16 left-0 w-full bg-white border-b border-gray-200 shadow opacity-0 translate-y-2 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-all duration-200 z-50">
+                            <div class="max-w-7xl mx-auto grid grid-cols-4 gap-8 py-8">
+                                <div class="lg:col-span-3">
+                                    <ul class="gap-4 grid lg:grid-cols-3">
+                                        <li><a href="all-digital-marketing.html" class="block text-sm text-gray-700 hover:text-indigo-600">All Digital Marketing</a></li>
+                                        <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">Digital Strategy</a></li>
+                                        <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">Affiliate Marketing</a></li>
+                                        <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">SEO</a></li>
+                                        <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">Social Media Marketing</a></li>
+                                        <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">Google My Business</a></li>
+                                        <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">Meta</a></li>
+                                        <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">YouTube Video Marketing</a></li>
+                                        <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">Graphic Design</a></li>
+                                    </ul>
+                                </div>
+                                <div class="bg-indigo-50 p-6 rounded-xl flex flex-col justify-between">
+                                    <div>
+                                        <span class="text-xs font-bold text-indigo-600 uppercase tracking-wide">New Launch</span>
+                                        <h4 class="text-base font-bold text-gray-900 mt-1">AI Assistant v2</h4>
+                                        <p class="text-xs text-gray-600 mt-2">Boost your team's workflow output by up to 40% with our latest neural engine.</p>
+                                    </div>
+                                    <a href="#" class="text-sm font-semibold text-indigo-600 hover:text-indigo-800 inline-flex items-center gap-1 mt-4">
+                                        Explore features
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="group h-full flex items-center">
+                        <button class="flex items-center gap-1 text-gray-600 group-hover:text-indigo-600 h-full cursor-pointer">
+                            Web & AI
+                            <svg class="w-3 h-3 transition-transform group-hover:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
+                        <div class="absolute top-16 left-0 w-full bg-white border-b border-gray-200 shadow opacity-0 translate-y-2 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-all duration-200 z-50">
+                            <div class="max-w-7xl mx-auto grid grid-cols-4 gap-8 py-8">
+                                <div class="lg:col-span-3">
+                                    <ul class="gap-4 grid lg:grid-cols-3">
+                                        <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">Web Development</a></li>
+                                        <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">App Development</a></li>
+                                        <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">Progressive Web App Development</a></li>
+                                        <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">Software Development</a></li>
+                                        <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">AI Agents</a></li>
+                                        <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">LLMs</a></li>
+                                        <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">Generative AI</a></li>
+                                        <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">Automation</a></li>
+                                        <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">AI APIs</a></li>
+                                        <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">ChatGPT</a></li>
+                                        <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">OpenAI</a></li>
+                                        <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">Chatbot</a></li>
+                                    </ul>
+                                </div>
+                                <div class="bg-indigo-50 p-6 rounded-xl flex flex-col justify-between">
+                                    <div>
+                                        <span class="text-xs font-bold text-indigo-600 uppercase tracking-wide">New Launch</span>
+                                        <h4 class="text-base font-bold text-gray-900 mt-1">AI Assistant v2</h4>
+                                        <p class="text-xs text-gray-600 mt-2">Boost your team's workflow output by up to 40% with our latest neural engine.</p>
+                                    </div>
+                                    <a href="#" class="text-sm font-semibold text-indigo-600 hover:text-indigo-800 inline-flex items-center gap-1 mt-4">
+                                        Explore features
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="group h-full flex items-center">
+                        <button class="flex items-center gap-1 text-gray-600 group-hover:text-indigo-600 h-full cursor-pointer">
+                            Business Communication
+                            <svg class="w-3 h-3 transition-transform group-hover:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
+                        <div class="absolute top-16 left-0 w-full bg-white border-b border-gray-200 shadow opacity-0 translate-y-2 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-all duration-200 z-50">
+                            <div class="max-w-7xl mx-auto grid grid-cols-4 gap-8 py-8">
+                                <div class="lg:col-span-3">
+                                    <ul class="gap-4 grid lg:grid-cols-3">
+                                        <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">CPaaS & SaaS</a></li>
+                                        <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">Bulk SMS</a></li>
+                                        <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">Promotional SMS</a></li>
+                                        <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">Transactional SMS</a></li>
+                                        <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">OTP SMS</a></li>
+                                        <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">DLT Registration</a></li>
+                                        <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">WhatsApp Business API</a></li>
+                                        <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">WhatsApp Integration</a></li>
+                                        <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">Toll Free Number</a></li>
+                                        <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">Telecommunication</a></li>
+                                        <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">World Telecommunication Day</a></li>
+                                    </ul>
+                                </div>
+                                <div class="bg-indigo-50 p-6 rounded-xl flex flex-col justify-between">
+                                    <div>
+                                        <span class="text-xs font-bold text-indigo-600 uppercase tracking-wide">New Launch</span>
+                                        <h4 class="text-base font-bold text-gray-900 mt-1">AI Assistant v2</h4>
+                                        <p class="text-xs text-gray-600 mt-2">Boost your team's workflow output by up to 40% with our latest neural engine.</p>
+                                    </div>
+                                    <a href="#" class="text-sm font-semibold text-indigo-600 hover:text-indigo-800 inline-flex items-center gap-1 mt-4">
+                                        Explore features
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="group h-full flex items-center">
+                        <button class="flex items-center gap-1 text-gray-600 group-hover:text-indigo-600 h-full cursor-pointer">
+                            More
+                            <svg class="w-3 h-3 transition-transform group-hover:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
+                        <div class="w-[250px] absolute top-16 left-50 bg-white border-b border-gray-200 shadow opacity-0 translate-y-2 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-all duration-200 z-50">
+                            <div class="p-4 lg:p-6">
+                                <ul class="gap-4 flex flex-col">
+                                    <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">Tech News</a></li>
+                                    <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">Startup News</a></li>
+                                    <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">Others</a></li>
+                                    <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">Company</a></li>
+                                    <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">About</a></li>
+                                    <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">Case Studies</a></li>
+                                    <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">Career</a></li>
+                                    <li><a href="#" class="block text-sm text-gray-700 hover:text-indigo-600">Privacy Policy</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                
+                <div class="w-[200px] text-end">
+                    <button type="button" id="login-modal" class="hidden md:inline-flex items-center text-white font-thin bg-secondary px-4 py-2.5 rounded-lg transition-all duration-300 ease-in-out shadow-xs gap-2 hover:gap-4 hover:bg-indigo-700">
+                        Free Counselling 
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-4 w-4" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 18l6-6l-6-6"></path></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden py-8 lg:py-16 2xl:py-24">
+        <div class="absolute inset-[0] h-[100%] -z-[1] bg-[linear-gradient(#fff_0%,#C7DEE9_50%,#74A4BC_120%)]"></div>
+        <div class="bg-noise"></div>
+        <div class="layer-tile"></div>
+        <div class="max-w-4xl mx-auto text-center space-y-4 lg:space-y-8">
+            <span class="uppercase tracking-widest font-bold bg-white/30 backdrop-blur-md text-sm rounded-full px-4 py-2.5 border border-white shadow">Enterprise Software Development Partner</span>
+            <h1 class="text-2xl md:text-4xl xl:text-5xl !leading-[1.2]">Transforming Businesses Through Smart Software Solutions</h1>
+            <p class="text-lg opacity-80 mt-4">We design and develop enterprise-grade mobile applications, web platforms, AI-powered software, ERP systems and custom digital solutions that help businesses innovate and scale.</p>
+            <div class="flex justify-center gap-3 mt-10">
+                <a href="#" class="hidden md:inline-flex items-center text-white bg-secondary px-4 py-2.5 rounded-lg transition-all duration-300 ease-in-out shadow-xs gap-2 hover:gap-4 hover:bg-indigo-700">Request a Demo <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-4 w-4" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 18l6-6l-6-6"></path></svg></a>
+                <a href="#" class="hidden md:inline-flex items-center text-secondary bg-white px-4 py-2.5 rounded-lg transition-all duration-300 ease-in-out shadow-xs gap-2 hover:text-white hover:bg-primary">Talk to Expert</a>
+            </div>
+            
+            <div class="flex justify-center items-center gap-3">
+                <!-- Customer Avatars -->
+                <div class="flex items-center -space-x-2">
+                    <img src="https://i.pravatar.cc/80?img=47" alt="Customer 1" class="w-8 h-8 rounded-full object-cover border border-white">
+                    <img src="https://i.pravatar.cc/80?img=44" alt="Customer 1" class="w-8 h-8 rounded-full object-cover border border-white">
+                    <img src="https://i.pravatar.cc/80?img=41" alt="Customer 1" class="w-8 h-8 rounded-full object-cover border border-white">
+                    <img src="https://i.pravatar.cc/80?img=48" alt="Customer 1" class="w-8 h-8 rounded-full object-cover border border-white">
+                </div>
+                <!-- Rating -->
+                <div class="flex items-center gap-2 text-slate-900">
+                    <div class="flex items-center gap-0.5 text-xl leading-none tracking-tight" aria-label="5 out of 5 stars">
+                        <span class="text-yellow-400">★</span>
+                        <span class="text-yellow-400">★</span>
+                        <span class="text-yellow-400">★</span>
+                        <span class="text-yellow-400">★</span>
+                        <span class="text-slate-800">★</span>
+                    </div>
+
+                    <div class="flex items-center gap-2 whitespace-nowrap text-base">
+                        <span class="font-medium">4.8/5</span>
+                        <span>257+ Reviews</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- // Hero Section -->
+
+    <!-- Client Logo -->
+    <section class="relative overflow-hidden py-8 lg:py-16 2xl:py-24 bg-[#f7f5f2]">
+        <div class="2xl:max-w-5xl max-w-7xl mx-auto space-y-8">
+            <div class="text-center space-y-3">
+                <span class="inline-block uppercase tracking-widest font-bold bg-white/30 backdrop-blur-md text-sm rounded-full px-4 py-2.5 border border-white shadow">Trusted By Businesses</span>
+                <h2 class="text-3xl lg:text-4xl font-bold">Helping Companies Build Modern Digital Products</h2>
+                <p class="text-base lg:text-lg">We partner with startups, SMEs and enterprises to build scalable mobile applications, business software, ERP systems, AI solutions and digital platforms.</p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 mb-10 gap-3 lg:gap-6">
+                <div class="count-slider">
+                    <div class="p-4 border-t border-primary bg-white">
+                        <b class="text-3xl lg:text-5xl block mb-2 text-primary">50+</b>
+                        <h3 class="text-xl font-semibold mb-2">Successful Projects</h3>
+                        <p class="leading-5 text-sm">From startups to enterprise software, we have delivered solutions across multiple industries.</p>
+                    </div>
+                    <div class="p-4 border-t border-secondary bg-white">
+                        <b class="text-3xl lg:text-5xl block mb-2 text-secondary">99%</b>
+                        <h3 class="text-xl font-semibold mb-2">Client Satisfaction</h3>
+                        <p class="leading-5 text-sm">We focus on long-term relationships by delivering reliable software and exceptional support.</p>
+                    </div>
+                    <div class="p-4 border-t border-yellow-400 bg-white">
+                        <b class="text-3xl lg:text-4xl block mb-2 text-yellow-400">★ ★ ★ ★ ★</b>
+                        <h3 class="text-xl font-semibold mb-2">Trusted Technology Partner</h3>
+                        <p class="leading-5 text-sm">We don't just develop software—we become your long-term technology partner.</p>
+                    </div>
+                </div>
+                <div class="lg:col-span-2 grid grid-cols-1 lg:grid-cols-2 gap-3">
+                    <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984" alt="Corporate Image 1" class="aspect-[2/1] object-cover">
+                    <img src="https://plus.unsplash.com/premium_photo-1661274151793-173c09ced789" alt="Corporate Image 2" class="aspect-[2/1] object-cover">
+                </div>
+            </div>
+            <div class="flex flex-row items-center gap-4 lg:gap-6">
+                <div class="w-[150px] shrink-0">
+                    <h3 class="text-lg leading-5 uppercase border-r pr-2">Trusted  client our wellnes</h3>
+                </div>
+                <div class="logo-marquee min-w-0 flex-1">
+                    <div class="p-1">
+                        <div class="h-[50px] w-[100px] bg-white overflow-hidden rounded-md py-3 px-4 flex justify-center">
+                            <img src="assets/images/logo/amazon.png" alt="" class="object-contain h-full" loading="eager">
+                        </div>
+                    </div><div class="p-1">
+                        <div class="h-[50px] w-[100px] bg-white overflow-hidden rounded-md py-3 px-4 flex justify-center">
+                            <img src="assets/images/logo/google.png" alt="" class="object-contain h-full" loading="eager">
+                        </div>
+                    </div>
+                    <div class="p-1">
+                        <div class="h-[50px] w-[100px] bg-white overflow-hidden rounded-md py-3 px-4 flex justify-center">
+                            <img src="assets/images/logo/microsoft.png" alt="" class="object-contain h-full" loading="eager">
+                        </div>
+                    </div>
+                    <div class="p-1">
+                        <div class="h-[50px] w-[100px] bg-white overflow-hidden rounded-md py-3 px-4 flex justify-center">
+                            <img src="assets/images/logo/tcs.png" alt="" class="object-contain h-full" loading="eager">
+                        </div>
+                    </div>
+                    <div class="p-1">
+                        <div class="h-[50px] w-[100px] bg-white overflow-hidden rounded-md py-3 px-4 flex justify-center">
+                            <img src="assets/images/logo/poultry_app.png" alt="" class="object-contain h-full" loading="eager">
+                        </div>
+                    </div>
+                    <div class="p-1">
+                        <div class="h-[50px] w-[100px] bg-white overflow-hidden rounded-md py-3 px-4 flex justify-center">
+                            <img src="assets/images/logo/amazon.png" alt="" class="object-contain h-full" loading="eager">
+                        </div>
+                    </div>
+    
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- // Client logo -->
+
+    <!-- Service -->
+    <section id="services" class="relative overflow-hidden py-8 lg:py-16 2xl:py-24 bg-white">
+        <div class="2xl:max-w-5xl max-w-7xl mx-auto text-center space-y-5 mb-5 lg:mb-8">
+            <span class="inline-block uppercase tracking-widest font-bold bg-white/30 backdrop-blur-md text-sm rounded-full px-4 py-2.5 border border-white shadow">Our Services</span>
+            <h2 class="text-3xl lg:text-4xl font-bold">Digital Solutions Designed Around Your Business Goals</h2>
+            <p class="text-base lg:text-lg">We combine strategy, design and engineering to build software that improves efficiency, automates workflows and accelerates business growth.</p>
+        </div>
+        <div class="max-w-7xl mx-auto p-2 lg:p-4 bg-[#f7f5f2] rounded-xl lg:rounded-2xl">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-2 lg:gap-4">
+                <div class="bg-white p-4 lg:p-6 rounded-xl shadow flex flex-col gap-2">
+                    <i class="ti ti-blocks p-2 rounded-xl bg-primary inline-flex self-start text-white text-xl leading-none mb-3"></i>
+                    <h3 class="text-xl lg:text-xl font-bold">Custom Software Development</h3>
+                    <p class="text-slate-500 leading-5 mb-2">Scalable enterprise software tailored to your unique business requirements.</p>
+                    <a href="#" class="inline-flex items-center text-indigo-600 text-xs font-bold transition-all duration-300 ease-in-out shadow-xs gap-1 hover:gap-2 hover:text-indigo-700">READ MORE <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-3 w-3" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 18l6-6l-6-6"></path></svg></a>
+                </div>
+
+                <div class="bg-white overflow-hidden rounded-xl shadow flex flex-col gap-2 md:col-span-2 relative">
+                    <video autoplay loop muted playsinline class="w-full aspect-[3/1.3] object-cover" style="background-image: url('assets/images/service_img.jpg');">
+                        <source src="assets/images/sercvice_video.mp4" type="video/mp4">
+                    </video>
+                    <div class="absolute w-[80%] bottom-5 text-center ms-[10%] text-xl lg:text-3xl text-white font-bold">
+                        Digital Solutions Designed Around Your Business Goals
+                    </div>
+                </div>
+
+                <div class="bg-white p-4 lg:p-6 rounded-xl shadow flex flex-col gap-2">
+                    <i class="ti ti-blocks p-2 rounded-xl bg-primary inline-flex self-start text-white text-xl leading-none mb-3"></i>
+                    <h3 class="text-xl lg:text-xl font-bold">Mobile App Development</h3>
+                    <p class="text-slate-500 leading-5 mb-2">High-performance Android and iOS applications built with Flutter.</p>
+                    <a href="#" class="inline-flex items-center text-indigo-600 text-xs font-bold transition-all duration-300 ease-in-out shadow-xs gap-1 hover:gap-2 hover:text-indigo-700">READ MORE <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-3 w-3" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 18l6-6l-6-6"></path></svg></a>
+                </div>
+                <div class="bg-white p-4 lg:p-6 rounded-xl shadow flex flex-col gap-2">
+                    <i class="ti ti-blocks p-2 rounded-xl bg-primary inline-flex self-start text-white text-xl leading-none mb-3"></i>
+                    <h3 class="text-xl lg:text-xl font-bold">Web Application Development</h3>
+                    <p class="text-slate-500 leading-5 mb-2">Modern web applications using Laravel, CodeIgniter and latest technologies.</p>
+                    <a href="#" class="inline-flex items-center text-indigo-600 text-xs font-bold transition-all duration-300 ease-in-out shadow-xs gap-1 hover:gap-2 hover:text-indigo-700">READ MORE <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-3 w-3" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 18l6-6l-6-6"></path></svg></a>
+                </div>
+                <div class="bg-white p-4 lg:p-6 rounded-xl shadow flex flex-col gap-2">
+                    <i class="ti ti-blocks p-2 rounded-xl bg-primary inline-flex self-start text-white text-xl leading-none mb-3"></i>
+                    <h3 class="text-xl lg:text-xl font-bold">UI/UX Design</h3>
+                    <p class="text-slate-500 leading-5 mb-2">Beautiful, intuitive and user-focused interface and experience design.</p>
+                    <a href="#" class="inline-flex items-center text-indigo-600 text-xs font-bold transition-all duration-300 ease-in-out shadow-xs gap-1 hover:gap-2 hover:text-indigo-700">READ MORE <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-3 w-3" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 18l6-6l-6-6"></path></svg></a>
+                </div>
+                <div class="bg-white p-4 lg:p-6 rounded-xl shadow flex flex-col gap-2">
+                    <i class="ti ti-blocks p-2 rounded-xl bg-primary inline-flex self-start text-white text-xl leading-none mb-3"></i>
+                    <h3 class="text-xl lg:text-xl font-bold">Cloud & API Integration</h3>
+                    <p class="text-slate-500 leading-5 mb-2">Cloud deployment, third-party API integration and scalable backend architecture.</p>
+                    <a href="#" class="inline-flex items-center text-indigo-600 text-xs font-bold transition-all duration-300 ease-in-out shadow-xs gap-1 hover:gap-2 hover:text-indigo-700">READ MORE <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-3 w-3" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 18l6-6l-6-6"></path></svg></a>
+                </div>
+                <div class="bg-white p-4 lg:p-6 rounded-xl shadow flex flex-col gap-2">
+                    <i class="ti ti-blocks p-2 rounded-xl bg-primary inline-flex self-start text-white text-xl leading-none mb-3"></i>
+                    <h3 class="text-xl lg:text-xl font-bold">AI & Business Automation</h3>
+                    <p class="text-slate-500 leading-5 mb-2">AI-powered solutions, automation tools and intelligent business workflows.</p>
+                    <a href="#" class="inline-flex items-center text-indigo-600 text-xs font-bold transition-all duration-300 ease-in-out shadow-xs gap-1 hover:gap-2 hover:text-indigo-700">READ MORE <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-3 w-3" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 18l6-6l-6-6"></path></svg></a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- // Service -->
+
+    <!-- Process Flow -->
+    <section id="process-section" class="relative bg-tertiary text-white">
+        <div class="relative mx-auto max-w-7xl lg:flex lg:items-start lg:gap-12 xl:gap-20">
+            <div aria-hidden="true" class="pointer-events-none absolute inset-0 overflow-hidden">
+                <div class="absolute -top-[0] left-[43%] h-[100%] w-px -rotate-[17deg] bg-white/15"></div>
+            </div>
+            <!-- LEFT: sticky heading (desktop) -->
+            <div class="relative z-10 w-full pb-4 pt-14 sm:pb-8 sm:pt-16 lg:sticky lg:top-0 lg:flex lg:h-screen lg:w-[45%] lg:shrink-0 lg:flex-col lg:justify-center lg:pb-0 lg:pt-0">
+                <p class="inline-flex w-fit uppercase tracking-widest font-bold bg-white/30 backdrop-blur-md text-sm rounded-full px-4 py-2.5 border border-white/50 shadow mb-4 shrink-0">Development Process</p>
+                <h2 class="text-[clamp(24px,4.5vw,50px)] font-semibold leading-[1.25]">
+                    A Transparent Process From Idea to Launch
+                </h2>
+                <p class="mt-5 text-sm lg:text-lg leading-[1.8] text-white/80 sm:mt-7">Every successful software project follows a structured process. We keep you involved at every milestone to ensure transparency, quality and timely delivery.</p>
+            </div>
+    
+            <!-- RIGHT: GSAP-pinned cards -->
+            <div class="cards-container relative min-w-0 w-full pb-0 lg:w-[56%]" aria-label="Our seven-step process">
+        
+                <div class="card-wrapper relative w-full pt-[10svh]">
+                    <article class="card flex w-full flex-col justify-between rounded-2xl bg-white p-4 sm:p-6 lg:p-8 space-y-4">
+                        <div class="flex items-start justify-between gap-4">
+                            <h3 class="text-xl md:text-2xl lg:text-3xl font-semibold leading-[1.12] tracking-wide text-secondary">Requirement Analysis</h3>
+                            <span class="shrink-0 text-xl font-bold text-primary tracking-widest sm:text-2xl">01</span>
+                        </div>
+                        <img src="assets/images/Requirement Analysis.jpg" class="object-cover aspect-[3/1.25] rounded-md" alt="">
+                        <p class="text-sm leading-7 text-slate-600 sm:text-base">We begin by understanding your business objectives, workflows, challenges and project requirements to define the right solution.</p>
+                    </article>
+                </div>
+        
+                <div class="card-wrapper relative w-full pt-[10svh]">
+                    <article class="card flex w-full flex-col justify-between rounded-2xl bg-white p-4 sm:p-6 lg:p-8 space-y-4">
+                        <div class="flex items-start justify-between gap-4">
+                            <h3 class="text-xl md:text-2xl lg:text-3xl font-semibold leading-[1.12] tracking-wide text-secondary">Planning & Strategy</h3>
+                            <span class="shrink-0 text-xl font-medium text-primary sm:text-2xl">02</span>
+                        </div>
+                        <img src="assets/images/Planning & Strategy.jpg" class="object-cover aspect-[3/1.25] rounded-md" alt="">
+                        <p class="text-sm leading-7 text-slate-600 sm:text-base">Our team prepares the project architecture, technology stack, timeline and development roadmap before implementation.</p>
+                    </article>
+                </div>
+        
+                <div class="card-wrapper relative w-full pt-[10svh]">
+                    <article class="card flex w-full flex-col justify-between rounded-2xl bg-white p-4 sm:p-6 lg:p-8 space-y-4">
+                        <div class="flex items-start justify-between gap-4">
+                            <h3 class="text-xl md:text-2xl lg:text-3xl font-semibold leading-[1.12] tracking-wide text-secondary">UI/UX Design</h3>
+                            <span class="shrink-0 text-xl font-medium text-primary sm:text-2xl">03</span>
+                        </div>
+                        <img src="assets/images/UI:UX Design.jpg" class="object-cover aspect-[3/1.25] rounded-md" alt="">
+                        <p class="text-sm leading-7 text-slate-600 sm:text-base">We create modern, intuitive and user-friendly interfaces that enhance user engagement and overall experience.</p>
+                    </article>
+                </div>
+        
+                <div class="card-wrapper relative w-full pt-[10svh]">
+                    <article class="card flex w-full flex-col justify-between rounded-2xl bg-white p-4 sm:p-6 lg:p-8 space-y-4">
+                        <div class="flex items-start justify-between gap-4">
+                            <h3 class="text-xl md:text-2xl lg:text-3xl font-semibold leading-[1.12] tracking-wide text-secondary">Development</h3>
+                            <span class="shrink-0 text-xl font-medium text-primary sm:text-2xl">04</span>
+                        </div>
+                        <img src="assets/images/Development.jpg" class="object-cover aspect-[3/1.25] rounded-md" alt="">
+                        <p class="text-sm leading-7 text-slate-600 sm:text-base">Our experienced developers build scalable, secure and high-performance software using modern technologies.</p>
+                    </article>
+                </div>
+        
+                <div class="card-wrapper relative w-full pt-[10svh]">
+                    <article class="card flex w-full flex-col justify-between rounded-2xl bg-white p-4 sm:p-6 lg:p-8 space-y-4">
+                        <div class="flex items-start justify-between gap-4">
+                            <h3 class="text-xl md:text-2xl lg:text-3xl font-semibold leading-[1.12] tracking-wide text-secondary">Quality Assurance</h3>
+                            <span class="shrink-0 text-xl font-medium text-primary sm:text-2xl">05</span>
+                        </div>
+                        <img src="assets/images/Quality Assurance.jpg" class="object-cover aspect-[3/1.25] rounded-md" alt="">
+                        <p class="text-sm leading-7 text-slate-600 sm:text-base">Every feature undergoes comprehensive testing to ensure reliability, performance and security before launch.</p>
+                    </article>
+                </div>
+        
+                <div class="card-wrapper relative w-full pt-[10svh]">
+                    <article class="card flex w-full flex-col justify-between rounded-2xl bg-white p-4 sm:p-6 lg:p-8 space-y-4">
+                        <div class="flex items-start justify-between gap-4">
+                            <h3 class="text-xl md:text-2xl lg:text-3xl font-semibold leading-[1.12] tracking-wide text-secondary">Deployment</h3>
+                            <span class="shrink-0 text-xl font-medium text-primary sm:text-2xl">06</span>
+                        </div>
+                        <img src="assets/images/Deployment.jpg" class="object-cover aspect-[3/1.25] rounded-md" alt="">
+                        <p class="text-sm leading-7 text-slate-600 sm:text-base">We deploy the application to production environments with proper optimization, monitoring and security configuration.</p>
+                    </article>
+                </div>
+        
+                <!-- Last card: no pin; it remains visible as you scroll out of the section. -->
+                <div class="card-wrapper relative w-full pb-[10svh] pt-[10svh]">
+                    <article class="card flex w-full flex-col justify-between rounded-2xl bg-white p-4 sm:p-6 lg:p-8 space-y-4">
+                        <div class="flex items-start justify-between gap-4">
+                            <h3 class="text-xl md:text-2xl lg:text-3xl font-semibold leading-[1.12] tracking-wide text-secondary">Maintenance & Support</h3>
+                            <span class="shrink-0 text-xl font-medium text-primary sm:text-2xl">07</span>
+                        </div>
+                        <img src="assets/images/Maintenance & Support.jpg" class="object-cover aspect-[3/1.25] rounded-md" alt="">
+                        <p class="text-sm leading-7 text-slate-600 sm:text-base">We provide continuous maintenance, updates, feature enhancements and technical support after project delivery.</p>
+                    </article>
+                </div>
+        
+            </div>
+        </div>
+    </section>
+    <!-- // Process Flow -->
+
+    <!-- Industries -->
+    <section id="process" aria-labelledby="process-title" class="relative text-black">
+        <video class="absolute inset-0 w-full h-full object-cover -z-10" autoplay muted loop playsinline preload="auto">
+            <source src="assets/images/industry_bg.mp4" type="video/mp4">
+        </video>
+        <!-- This stage is pinned by GSAP while the cards move horizontally -->
+        <div data-process-pin class="flex flex-col justify-center overflow-hidden py-8 lg:py-16 2xl:pt-[150px]">
+    
+            <!-- Heading / CTA -->
+            <div class="mx-auto grid w-full max-w-7xl gap-5 lg:grid-cols-[1.25fr_0.75fr] lg:items-end lg:gap-12">
+                <div>
+                    <p data-reveal class="inline-block uppercase tracking-widest font-bold bg-white/30 backdrop-blur-md text-sm rounded-full px-4 py-2.5 border border-white shadow mb-4">Industries We Serve</p>
+                    <h2 id="process-title" data-reveal class="max-w-[680px] text-3xl lg:text-4xl font-bold">Building Software Across Multiple Industries</h2>
+                </div>
+                <div data-reveal>
+                    <p class="text-sm leading-6 text-slate-600 sm:text-[15px] sm:leading-6">
+                        Every industry has unique challenges. We develop custom software tailored to specific business processes, compliance requirements and customer expectations.
+                    </p>
+                    <a href="#" class="mt-4 inline-flex items-center text-white bg-secondary px-4 py-2.5 rounded-lg transition-all duration-300 ease-in-out shadow-xs gap-2 hover:gap-4 hover:bg-indigo-700">
+                        <span>See how we work</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-4 w-4" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 18l6-6l-6-6"></path></svg>
+                    </a>
+                </div>
+            </div>
+    
+            <!-- Scroll progress -->
+            <div class="mx-auto mt-4 w-full max-w-7xl sm:mt-6 lg:mt-8">
+                <div class="h-px w-full overflow-hidden bg-[#DCE0E6]">
+                    <div data-process-progress class="h-full w-full origin-left scale-x-0 bg-primary"></div>
+                </div>
+                <div class="mt-2 flex items-center justify-between text-[10px] font-medium uppercase tracking-[0.15em] text-primary">
+                    <span>01 / Discover</span><span>06 / Launch</span>
+                </div>
+            </div>
+    
+            <!-- Horizontal cards viewport -->
+            <div data-process-viewport class="mt-5 w-full overflow-hidden sm:mt-7 lg:mt-9">
+                <ol data-process-track class="flex w-max list-none gap-3 pl-5 pr-5 sm:gap-5 sm:pl-8 sm:pr-8 lg:gap-6 lg:pl-[max(2rem,calc((100vw-80rem)/2))] lg:pr-8">
+                    <li data-step class="w-[min(84vw,350px)] shrink-0 sm:w-[380px] lg:w-[410px]">
+                        <article class="flex h-[clamp(205px,43svh,300px)] flex-col rounded-2xl bg-white p-5 sm:p-7 shadow m-2">
+                            <div class="mb-6 flex items-center justify-between gap-4">
+                                <span class="text-xs font-semibold tracking-[0.12em] text-slate-400">01 / 06</span>
+                                <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-primary text-white">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-7 w-7" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><path pathLength="1" d="m10.065 12.493l-6.18 1.318a.934.934 0 0 1-1.108-.702l-.537-2.15a1.07 1.07 0 0 1 .691-1.265l13.504-4.44m-2.875 6.493l4.332-.924M16 21l-3.105-6.21"/><path pathLength="1" d="M16.485 5.94a2 2 0 0 1 1.455-2.425l1.09-.272a1 1 0 0 1 1.212.727l1.515 6.06a1 1 0 0 1-.727 1.213l-1.09.272a2 2 0 0 1-2.425-1.455zM6.158 8.633l1.114 4.456M8 21l3.105-6.21"/><circle pathLength="1" cx="12" cy="13" r="2"/></g></svg>
+                                </span>
+                            </div>
+                            <h3 class="mb-3 text-xl sm:text-2xl font-semibold leading-tight text-slate-950">Healthcare</h3>
+                            <p class="text-base leading-7 text-slate-600 sm:text-md mb-4">Hospital management systems, patient portals, appointment booking, EMR and healthcare automation solutions.</p>
+                            <a href="#" class="inline-flex items-center text-indigo-600 text-xs font-bold transition-all duration-300 ease-in-out shadow-xs gap-1 hover:gap-2 hover:text-indigo-700">READ MORE <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-4 w-4" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 18l6-6l-6-6"></path></svg></a>
+                        </article>
+                    </li>
+                    <li data-step class="w-[min(84vw,350px)] shrink-0 sm:w-[380px] lg:w-[410px]">
+                        <article class="flex h-[clamp(205px,43svh,300px)] flex-col rounded-2xl bg-white p-5 sm:p-7 shadow m-2">
+                            <div class="mb-6 flex items-center justify-between gap-4">
+                                <span class="text-xs font-semibold tracking-[0.12em] text-slate-400">02 / 06</span>
+                                <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-primary text-white">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-7 w-7" aria-hidden="true" focusable="false"><path pathLength="1" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Zm-6.8-2.8l2-2m-5-1l2-2m-5-1l2-2m7 11l2-2"/></svg>
+                                </span>
+                            </div>
+                            <h3 class="mb-3 text-xl sm:text-2xl font-semibold leading-tight text-slate-950">Education</h3>
+                            <p class="text-base leading-7 text-slate-600 sm:text-md mb-4">LMS platforms, school ERP, student management systems, eLearning applications and online examination portals.</p>
+                            <a href="#" class="inline-flex items-center text-indigo-600 text-xs font-bold transition-all duration-300 ease-in-out shadow-xs gap-1 hover:gap-2 hover:text-indigo-700">READ MORE <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-4 w-4" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 18l6-6l-6-6"></path></svg></a>
+                        </article>
+                    </li>
+                    <li data-step class="w-[min(84vw,350px)] shrink-0 sm:w-[380px] lg:w-[410px]">
+                        <article class="flex h-[clamp(205px,43svh,300px)] flex-col rounded-2xl bg-white p-5 sm:p-7 shadow m-2">
+                            <div class="mb-6 flex items-center justify-between gap-4">
+                                <span class="text-xs font-semibold tracking-[0.12em] text-slate-400">03 / 06</span>
+                                <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-primary text-white">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-7 w-7" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><path pathLength="1" d="m18 13l-.654-4.736a4 4 0 0 0-2.756-3.266l-9.163-2.9a2 2 0 0 0-2.017.493l-.82.819a2 2 0 0 0-.492 2.017l2.9 9.163a4 4 0 0 0 3.266 2.756L13 18"/><path pathLength="1" d="M18.648 12.352a1.205 1.205 0 0 1 1.704 0l1.296 1.296a1.205 1.205 0 0 1 0 1.704l-6.296 6.296a1.205 1.205 0 0 1-1.704 0l-1.296-1.296a1.205 1.205 0 0 1 0-1.704zM3 3l6.586 6.586"/><circle pathLength="1" cx="11" cy="11" r="2"/></g></svg>
+                                </span>
+                            </div>
+                            <h3 class="mb-3 text-xl sm:text-2xl font-semibold leading-tight text-slate-950">Retail & eCommerce</h3>
+                            <p class="text-base leading-7 text-slate-600 sm:text-md mb-4">Retail management software, eCommerce platforms, inventory management and billing systems.</p>
+                            <a href="#" class="inline-flex items-center text-indigo-600 text-xs font-bold transition-all duration-300 ease-in-out shadow-xs gap-1 hover:gap-2 hover:text-indigo-700">READ MORE <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-4 w-4" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 18l6-6l-6-6"></path></svg></a>
+                        </article>
+                    </li>
+                    <li data-step class="w-[min(84vw,350px)] shrink-0 sm:w-[380px] lg:w-[410px]">
+                        <article class="flex h-[clamp(205px,43svh,300px)] flex-col rounded-2xl bg-white p-5 sm:p-7 shadow m-2">
+                            <div class="mb-6 flex items-center justify-between gap-4">
+                                <span class="text-xs font-semibold tracking-[0.12em] text-slate-400">04 / 06</span>
+                                <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-primary text-white">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-7 w-7" aria-hidden="true" focusable="false"><path pathLength="1" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="m18 16l4-4l-4-4M6 8l-4 4l4 4m8.5-12l-5 16"/></svg>
+                                </span>
+                            </div>
+                            <h3 class="mb-3 text-xl sm:text-2xl font-semibold leading-tight text-slate-950">Restaurant & Food</h3>
+                            <p class="text-base leading-7 text-slate-600 sm:text-md mb-4">Restaurant ordering systems, delivery management, kitchen display systems and POS solutions.</p>
+                            <a href="#" class="inline-flex items-center text-indigo-600 text-xs font-bold transition-all duration-300 ease-in-out shadow-xs gap-1 hover:gap-2 hover:text-indigo-700">READ MORE <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-4 w-4" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 18l6-6l-6-6"></path></svg></a>
+                        </article>
+                    </li>
+                    <li data-step class="w-[min(84vw,350px)] shrink-0 sm:w-[380px] lg:w-[410px]">
+                        <article class="flex h-[clamp(205px,43svh,300px)] flex-col rounded-2xl bg-white p-5 sm:p-7 shadow m-2">
+                            <div class="mb-6 flex items-center justify-between gap-4">
+                                <span class="text-xs font-semibold tracking-[0.12em] text-slate-400">05 / 06</span>
+                                <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-primary text-white">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-7 w-7" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><path pathLength="1" d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09"/><path pathLength="1" d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path pathLength="1" d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05"/></g></svg>
+                                </span>
+                            </div>
+                            <h3 class="mb-3 text-xl sm:text-2xl font-semibold leading-tight text-slate-950">Manufacturing</h3>
+                            <p class="text-base leading-7 text-slate-600 sm:text-md mb-4">Production management, inventory tracking, workflow automation and factory ERP solutions.</p>
+                            <a href="#" class="inline-flex items-center text-indigo-600 text-xs font-bold transition-all duration-300 ease-in-out shadow-xs gap-1 hover:gap-2 hover:text-indigo-700">READ MORE <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-4 w-4" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 18l6-6l-6-6"></path></svg></a>
+                        </article>
+                    </li>
+                    <li data-step class="w-[min(84vw,350px)] shrink-0 sm:w-[380px] lg:w-[410px]">
+                        <article class="flex h-[clamp(205px,43svh,300px)] flex-col rounded-2xl bg-white p-5 sm:p-7 shadow m-2">
+                            <div class="mb-6 flex items-center justify-between gap-4">
+                                <span class="text-xs font-semibold tracking-[0.12em] text-slate-400">06 / 06</span>
+                                <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-primary text-white">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-7 w-7" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><path pathLength="1" d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09"/><path pathLength="1" d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path pathLength="1" d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05"/></g></svg>
+                                </span>
+                            </div>
+                            <h3 class="mb-3 text-xl sm:text-2xl font-semibold leading-tight text-slate-950">Finance</h3>
+                            <p class="text-base leading-7 text-slate-600 sm:text-md mb-4">Accounting software, finance management, loan processing and digital payment platforms.</p>
+                            <a href="#" class="inline-flex items-center text-indigo-600 text-xs font-bold transition-all duration-300 ease-in-out shadow-xs gap-1 hover:gap-2 hover:text-indigo-700">READ MORE <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-4 w-4" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 18l6-6l-6-6"></path></svg></a>
+                        </article>
+                    </li>
+                </ol>
+            </div>
+        </div>
+        
+    </section>
+    <!-- // Industries -->
+    
+    <!-- Project CTA / Technology -->
+    <section class="relative overflow-hidden py-8 lg:py-16 2xl:py-24">
+        <div class="cta-panel relative mx-auto max-w-7xl overflow-hidden rounded-3xl px-6 py-10 sm:px-10 sm:py-14 lg:px-16 lg:py-16 mb-10 lg:mb-16">
+            <div aria-hidden="true" class="cta-orb cta-orb-one"></div>
+            <div aria-hidden="true" class="cta-orb cta-orb-two"></div>
+    
+            <div class="relative z-10 grid items-center gap-10 lg:grid-cols-[1.25fr_0.75fr] lg:gap-16">
+                <div>
+                    <p class="mb-5 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-white/75">
+                        <span class="h-2 w-2 rounded-full bg-primary"></span>
+                        Start a conversation
+                    </p>
+                    <h2 class="max-w-3xl text-3xl font-bold leading-[1.1] text-white sm:text-4xl lg:text-5xl">Looking for a Custom Software Solution?</h2>
+                    <p class="mt-5 max-w-2xl text-base leading-7 text-white/75 sm:text-lg">Every business is different. We design and develop custom software tailored to your workflows, industry and long-term business vision.</p>
+    
+                    <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+                        <a href="#" class="inline-flex items-center text-white bg-primary px-4 py-2.5 rounded-lg transition-all duration-300 ease-in-out shadow-xs gap-2 hover:gap-4 hover:bg-red-600">
+                            Book a free consultation
+                            <i class="ti ti-chevron-right leading-none"></i>
+                        </a>
+                        <a href="#process-section" class="inline-flex items-center justify-center gap-2 rounded-xl border border-white/25 px-5 py-3.5 text-sm font-bold text-white transition duration-300 hover:border-white hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-secondary">
+                            See how we work
+                            <i class="ti ti-arrow-down text-lg leading-none" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+    
+                <aside class="rounded-2xl border border-white/15 bg-white/10 p-5 backdrop-blur-sm sm:p-6" aria-label="Consultation benefits">
+                    <p class="text-sm font-bold text-white">What you’ll get in the first call</p>
+                    <ul class="mt-5 space-y-4 text-sm leading-6 text-white/75">
+                        <li class="flex gap-3">
+                            <i class="ti ti-circle-check mt-0.5 text-xl leading-none text-primary" aria-hidden="true"></i>
+                            <span>A clear view of your product scope and priorities.</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <i class="ti ti-circle-check mt-0.5 text-xl leading-none text-primary" aria-hidden="true"></i>
+                            <span>Practical technology recommendations for your goals.</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <i class="ti ti-circle-check mt-0.5 text-xl leading-none text-primary" aria-hidden="true"></i>
+                            <span>A realistic delivery path from idea to launch.</span>
+                        </li>
+                    </ul>
+                    <div class="mt-6 border-t border-white/15 pt-5 text-xs font-medium text-white/60">No pressure. Just a focused conversation about what’s possible.</div>
+                </aside>
+            </div>
+        </div>
+
+        <div class="2xl:max-w-5xl max-w-7xl mx-auto text-center space-y-5 mb-5 lg:mb-8">
+            <span class="inline-block uppercase tracking-widest font-bold bg-white/30 backdrop-blur-md text-sm rounded-full px-4 py-2.5 border border-white shadow">Our Technology Stack</span>
+            <h2 class="text-3xl lg:text-4xl font-bold">Technologies We Use</h2>
+            <p class="text-base lg:text-lg">We leverage modern technologies, frameworks, and tools to build scalable, secure, and high-performance digital solutions that drive innovation and business growth.</p>
+        </div>
+
+        <div class="max-w-6xl mx-auto">
+            <!-- Technology Tabs -->
+            <div class="flex items-center justify-center gap-3 overflow-x-auto pb-5 border-b border-gray-200">
+
+                <button data-tab="mobile"
+                    class="tech-tab active-tab shrink-0 px-7 py-3 rounded-full border-2 border-primary bg-primary text-white font-semibold transition-all">
+                    Mobile
+                </button>
+
+                <button data-tab="frontend"
+                    class="tech-tab shrink-0 px-7 py-3 rounded-full border-2 border-gray-300 text-gray-500 font-semibold hover:border-primary transition-all">
+                    Frontend
+                </button>
+
+                <button data-tab="backend"
+                    class="tech-tab shrink-0 px-7 py-3 rounded-full border-2 border-gray-300 text-gray-500 font-semibold hover:border-primary transition-all">
+                    Backend
+                </button>
+
+                <button data-tab="cms"
+                    class="tech-tab shrink-0 px-7 py-3 rounded-full border-2 border-gray-300 text-gray-500 font-semibold hover:border-primary transition-all">
+                    CMS
+                </button>
+
+                <button data-tab="database"
+                    class="tech-tab shrink-0 px-7 py-3 rounded-full border-2 border-gray-300 text-gray-500 font-semibold hover:border-primary transition-all">
+                    Database
+                </button>
+
+                <button data-tab="devops"
+                    class="tech-tab shrink-0 px-7 py-3 rounded-full border-2 border-gray-300 text-gray-500 font-semibold hover:border-primary transition-all">
+                    DevOps
+                </button>
+
+                <button data-tab="testing"
+                    class="tech-tab shrink-0 px-7 py-3 rounded-full border-2 border-gray-300 text-gray-500 font-semibold hover:border-primary transition-all">
+                    Testing
+                </button>
+
+            </div>
+
+            <!-- Technology Content -->
+            <div class="pt-8">
+
+                <!-- Mobile -->
+                <div id="mobile" class="tech-panel flex flex-wrap justify-center gap-4 lg:gap-6 text-center">
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/ios.svg" class="h-16" alt=""> <p class="mt-4 font-medium">iOS</p></div>
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/android.svg" class="h-16" alt=""> <p class="mt-4 font-medium">Android</p></div>
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/react-native.svg" class="h-16" alt=""> <p class="mt-4 font-medium">React Native</p></div>
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/flutter.svg" class="h-16" alt=""> <p class="mt-4 font-medium">Flutter</p></div>
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/swift.svg" class="h-16" alt=""> <p class="mt-4 font-medium">Swift</p></div>
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/kotlin.svg" class="h-16" alt=""> <p class="mt-4 font-medium">Kotlin</p></div>
+                </div>
+
+                <!-- Frontend -->
+                <div id="frontend" class="tech-panel hidden flex-wrap justify-center gap-4 lg:gap-6 text-center">
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/HTML5.svg" class="h-16" alt=""> <p class="mt-4 font-medium">HTML5</p></div>
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/react.svg" class="h-16" alt=""> <p class="mt-4 font-medium">ReactJS</p></div>
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/vueJS.webp" class="h-16" alt=""> <p class="mt-4 font-medium">VueJS</p></div>
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/angular.svg" class="h-16" alt=""> <p class="mt-4 font-medium">Angular</p></div>
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/Next-JS.svg" class="h-16" alt=""> <p class="mt-4 font-medium">Next JS</p></div>
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/typescript.svg" class="h-16" alt=""> <p class="mt-4 font-medium">Typescript</p></div>
+                </div>
+
+                <!-- Backend -->
+                <div id="backend" class="tech-panel hidden flex-wrap justify-center gap-4 lg:gap-6 text-center">
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/php.svg" class="h-16" alt=""> <p class="mt-4 font-medium">PHP</p></div>
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/laravel.svg" class="h-16" alt=""> <p class="mt-4 font-medium">Laravel</p></div>
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/nodejs.svg" class="h-16" alt=""> <p class="mt-4 font-medium">NodeJS</p></div>
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/python.svg" class="h-16" alt=""> <p class="mt-4 font-medium">Python</p></div>
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/typescript.svg" class="h-16" alt=""> <p class="mt-4 font-medium">Java Springboot</p></div>
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/django.svg" class="h-16" alt=""> <p class="mt-4 font-medium">Django</p></div>
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/flask.svg" class="h-16" alt=""> <p class="mt-4 font-medium">Flask</p></div>
+                </div>
+
+                <!-- CMS -->
+                <div id="cms" class="tech-panel hidden flex-wrap justify-center gap-4 lg:gap-6 text-center">
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/wordpress.svg" class="h-16" alt=""> <p class="mt-4 font-medium">WordPress</p></div>
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/magento.svg" class="h-16" alt=""> <p class="mt-4 font-medium">Magento</p></div>
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/shopify.svg" class="h-16" alt=""> <p class="mt-4 font-medium">Shopify</p></div>
+                </div>
+
+                <!-- Database -->
+                <div id="database" class="tech-panel hidden flex-wrap justify-center gap-4 lg:gap-6 text-center">
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/mySQL.svg" class="h-16" alt=""> <p class="mt-4 font-medium">MySQL</p></div>
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/postGreSQL.svg" class="h-16" alt=""> <p class="mt-4 font-medium">PostgreSQL</p></div>
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/mongoDB.svg" class="h-16" alt=""> <p class="mt-4 font-medium">MongoDB</p></div>
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/realm.svg" class="h-16" alt=""> <p class="mt-4 font-medium">Realm</p></div>
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/firebase-1.svg" class="h-16" alt=""> <p class="mt-4 font-medium">Firebase</p></div>
+                </div>
+
+                <!-- DevOps -->
+                <div id="devops" class="tech-panel hidden flex-wrap justify-center gap-4 lg:gap-6 text-center">
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/microsoft-azure.svg" class="h-16" alt=""> <p class="mt-4 font-medium">Microsoft Azure</p></div>
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/google-cloud.svg" class="h-16" alt=""> <p class="mt-4 font-medium">Google Cloude</p></div>
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/aws.svg" class="h-16" alt=""> <p class="mt-4 font-medium">AWS</p></div>
+                </div>
+
+                <!-- Testing -->
+                <div id="testing" class="tech-panel hidden flex-wrap justify-center gap-4 lg:gap-6 text-center">
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/jira.svg" class="h-16" alt=""> <p class="mt-4 font-medium">Jira</p></div>
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/bugzilla.svg" class="h-16" alt=""> <p class="mt-4 font-medium">Bugzilla</p></div>
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/maven.svg" class="h-16" alt=""> <p class="mt-4 font-medium">Maven</p></div>
+                    <div class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)] lg:w-[calc(16.666%-20px)] flex flex-col items-center justify-center p-4 shadow rounded-2xl"><img src="assets/images/technology/selenium-1.svg" class="h-16" alt=""> <p class="mt-4 font-medium">Selenium</p></div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- Project CTA / Technology -->
+
+    <!-- Testimonial -->
+    <section class="relative isolate overflow-hidden bg-slate-100 pb-20 pt-16 sm:pb-24 sm:pt-20 lg:pb-28 lg:pt-[96px]" aria-labelledby="testimonial-title">
+        <div class="relative">
+            <div class="2xl:max-w-5xl max-w-7xl mx-auto text-center space-y-5 mb-5 lg:mb-8">
+                <span class="inline-block uppercase tracking-widest font-bold bg-white/30 backdrop-blur-md text-sm rounded-full px-4 py-2.5 border border-white shadow">Client Testimonials</span>
+                <h2 class="text-3xl lg:text-4xl font-bold">What Our Clients Say About Working With Us</h2>
+                <p class="text-base lg:text-lg">Our clients' success is our greatest achievement. Discover how our innovative solutions, dedicated team and commitment to quality have helped businesses turn their ideas into reality.</p>
+            </div>
+
+          <div class="mt-14 sm:mt-16 lg:mt-20" role="region" aria-roledescription="carousel" aria-label="Customer testimonials">
+            <div id="testimonialsSlider" class="testimonials-slider">
+    
+              <!-- 01 — Left card on first view -->
+              <div class="testimonial-slide px-[10px] sm:px-[16px] lg:px-[24px]">
+                <article class="testimonial-card flex h-[475px] flex-col justify-between rounded-[30px] bg-white px-6 pb-8 pt-9 text-center sm:h-[415px] sm:rounded-[42px] sm:px-8 sm:pb-10 sm:pt-11 lg:h-[clamp(415px,35vw,450px)] lg:px-10 lg:pb-12" aria-label="Testimonial by Indra M.">
+                  <div class="flex flex-col items-center">
+                    <div class="relative flex h-[64px] w-[64px] items-center justify-center overflow-hidden rounded-full bg-[#e7e7e7] text-base font-semibold text-slate-600">
+                      IM
+                      <img class="absolute inset-0 h-full w-full object-cover" src="https://i.pravatar.cc/80?img=47" alt="" loading="lazy" onerror="this.style.display='none'" />
+                    </div>
+                    <h3 class="mt-5 text-[19px] font-medium leading-snug tracking-[-.035em] sm:mt-6 sm:text-[22px]">— Indra M., Private Employee</h3>
+                    <p class="mt-2 max-w-[320px] text-[13px] leading-[1.55] text-[#747781] sm:text-[16px]">Recent graduate, Marketing at<br />Sweetpals</p>
+                  </div>
+                  <div>
+                    <div class="mb-5 flex items-center justify-center gap-3 sm:mb-6" aria-label="Rating: 5 out of 5">
+                      <span class="text-[21px] leading-none tracking-[3px] text-[#fa5017] sm:text-[24px]" aria-hidden="true">★★★★★</span>
+                      <span class="text-[16px] font-medium sm:text-[18px]">5.0</span>
+                    </div>
+                    <blockquote class="mx-auto max-w-[420px] text-[15px] leading-[1.4] tracking-[-.02em] sm:text-[17px] lg:text-[18px]">
+                      "QFR Is The Best Solution For Anyone Looking To Take Control Of Their Finances. Its Analysis Is Detailed, Features Are Comprehensive, And The Interface Is Incredibly User-Friendly!"
+                    </blockquote>
+                  </div>
+                </article>
+              </div>
+    
+              <!-- 02 — Center card on first view -->
+              <div class="testimonial-slide px-[10px] sm:px-[16px] lg:px-[24px]">
+                <article class="testimonial-card flex h-[475px] flex-col justify-between rounded-[30px] bg-white px-6 pb-8 pt-9 text-center sm:h-[415px] sm:rounded-[42px] sm:px-8 sm:pb-10 sm:pt-11 lg:h-[clamp(415px,35vw,450px)] lg:px-10 lg:pb-12" aria-label="Testimonial by Rina P.">
+                  <div class="flex flex-col items-center">
+                    <div class="relative flex h-[64px] w-[64px] items-center justify-center overflow-hidden rounded-full bg-[#e8e8e8] text-base font-semibold text-slate-600">
+                      RP
+                      <img class="absolute inset-0 h-full w-full object-cover" src="https://i.pravatar.cc/80?img=44" alt="" loading="lazy" onerror="this.style.display='none'" />
+                    </div>
+                    <h3 class="mt-5 text-[19px] font-medium leading-snug tracking-[-.035em] sm:mt-6 sm:text-[22px]">— Rina P., Business Owner</h3>
+                    <p class="mt-2 max-w-[320px] text-[13px] leading-[1.55] text-[#747781] sm:text-[16px]">Recent graduate, Marketing at<br />Sweetpals</p>
+                  </div>
+                  <div>
+                    <div class="mb-5 flex items-center justify-center gap-3 sm:mb-6" aria-label="Rating: 5 out of 5">
+                      <span class="text-[21px] leading-none tracking-[3px] text-[#fa5017] sm:text-[24px]" aria-hidden="true">★★★★★</span>
+                      <span class="text-[16px] font-medium sm:text-[18px]">5.0</span>
+                    </div>
+                    <blockquote class="mx-auto max-w-[420px] text-[15px] leading-[1.4] tracking-[-.02em] sm:text-[17px] lg:text-[18px]">
+                      "QFR Has Helped Me Manage My Business Finances More Efficiently. The Detailed And Accurate Reports Make Financial Planning Much Easier. Highly Recommended For Entrepreneurs!"
+                    </blockquote>
+                  </div>
+                </article>
+              </div>
+    
+              <!-- 03 — Right card on first view -->
+              <div class="testimonial-slide px-[10px] sm:px-[16px] lg:px-[24px]">
+                <article class="testimonial-card flex h-[475px] flex-col justify-between rounded-[30px] bg-white px-6 pb-8 pt-9 text-center sm:h-[415px] sm:rounded-[42px] sm:px-8 sm:pb-10 sm:pt-11 lg:h-[clamp(415px,35vw,450px)] lg:px-10 lg:pb-12" aria-label="Testimonial by Maya L.">
+                  <div class="flex flex-col items-center">
+                    <div class="relative flex h-[64px] w-[64px] items-center justify-center overflow-hidden rounded-full bg-[#e7e7e7] text-base font-semibold text-slate-600">
+                      ML
+                      <img class="absolute inset-0 h-full w-full object-cover" src="https://i.pravatar.cc/80?img=46" alt="" loading="lazy" onerror="this.style.display='none'" />
+                    </div>
+                    <h3 class="mt-5 text-[19px] font-medium leading-snug tracking-[-.035em] sm:mt-6 sm:text-[22px]">— Maya L., Freelancer</h3>
+                    <p class="mt-2 max-w-[320px] text-[13px] leading-[1.55] text-[#747781] sm:text-[16px]">Recent graduate, Marketing at<br />Sweetpals</p>
+                  </div>
+                  <div>
+                    <div class="mb-5 flex items-center justify-center gap-3 sm:mb-6" aria-label="Rating: 5 out of 5">
+                      <span class="text-[21px] leading-none tracking-[3px] text-[#fa5017] sm:text-[24px]" aria-hidden="true">★★★★★</span>
+                      <span class="text-[16px] font-medium sm:text-[18px]">5.0</span>
+                    </div>
+                    <blockquote class="mx-auto max-w-[420px] text-[15px] leading-[1.4] tracking-[-.02em] sm:text-[17px] lg:text-[18px]">
+                      "Data Security And Ease Of Access Are My Top Priorities, And QFR Delivers Both. Now I Can Manage My Personal Finances With Peace Of Mind."
+                    </blockquote>
+                  </div>
+                </article>
+              </div>
+    
+            </div>
+          </div>
+    
+          <!-- Slick pagination -->
+          <div id="testimonialDots" class="mt-9 flex justify-center sm:mt-11" aria-label="Testimonial pagination"></div>
+    
+          <!-- Custom navigation -->
+          <div class="mt-8 flex justify-center gap-4 sm:mt-9">
+            <button id="testimonialPrev" type="button" class="testimonial-nav flex h-[62px] w-[62px] items-center justify-center rounded-full border border-[#666874] bg-transparent text-[#11111d] transition-colors duration-200 hover:bg-white sm:h-[68px] sm:w-[68px]" aria-label="Previous testimonial">
+              <svg width="23" height="23" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5m0 0 6-6m-6 6 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button id="testimonialNext" type="button" class="testimonial-nav flex h-[62px] w-[62px] items-center justify-center rounded-full border border-[#0e0b1b] bg-[#0e0b1b] text-white transition-colors duration-200 hover:bg-[#282336] sm:h-[68px] sm:w-[68px]" aria-label="Next testimonial">
+              <svg width="23" height="23" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+
+        </div>
+    </section>
+    <!-- // Testimonial -->
+
+    <!-- Blog -->
+    <section class="blog-section relative overflow-hidden bg-white py-16 sm:py-20 lg:py-24" aria-labelledby="blog-title">
+        <div class="mx-auto max-w-7xl">
+            <div class="flex flex-col gap-7 lg:flex-row lg:items-end lg:justify-between">
+                <div class="max-w-2xl">
+                    <span class="inline-block rounded-full border border-[#d9e6ec] bg-[#f2f8fb] px-4 py-2 text-sm font-bold uppercase tracking-widest text-secondary">Insights &amp; Resources</span>
+                    <h2 id="blog-title" class="mt-5 text-3xl font-bold leading-tight text-slate-900 lg:text-4xl">Latest ideas from our team</h2>
+                    <p class="mt-3 text-base leading-7 text-slate-600 lg:text-lg">Practical perspectives on product strategy, design, engineering and the technology helping businesses move forward.</p>
+                </div>
+
+                <div class="flex items-center gap-3">
+                    <button id="blogPrev" type="button" class="blog-nav flex h-11 w-11 items-center justify-center rounded-full border border-slate-300 bg-white text-slate-900 transition-all hover:border-secondary hover:bg-secondary hover:text-white" aria-label="Previous articles">
+                        <i class="ti ti-arrow-left text-xl" aria-hidden="true"></i>
+                    </button>
+                    <button id="blogNext" type="button" class="blog-nav flex h-11 w-11 items-center justify-center rounded-full bg-secondary text-white shadow-sm transition-all hover:bg-primary" aria-label="Next articles">
+                        <i class="ti ti-arrow-right text-xl" aria-hidden="true"></i>
+                    </button>
+                    <a href="#" class="ml-2 inline-flex items-center gap-2 text-sm font-bold text-secondary transition-colors hover:text-primary">
+                        View all articles
+                        <i class="ti ti-arrow-up-right text-lg" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="mt-10 sm:mt-12" role="region" aria-roledescription="carousel" aria-label="Latest articles">
+                <div id="blogSlider" class="blog-slider">
+                    <div class="blog-slide">
+                        <article class="blog-card group h-full overflow-hidden rounded-3xl border border-slate-200 bg-white">
+                            <a href="#" class="block h-full" aria-label="Read: How to turn a product idea into a clear digital roadmap">
+                                <div class="relative aspect-[16/9] overflow-hidden bg-slate-100">
+                                    <img src="assets/images/Planning &amp; Strategy.jpg" alt="Team planning a digital product strategy" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy">
+                                    <span class="absolute left-4 top-4 rounded-full bg-white/95 px-3 py-1.5 text-xs font-bold text-secondary shadow-sm backdrop-blur">Strategy</span>
+                                </div>
+                                <div class="flex min-h-[224px] flex-col p-6">
+                                    <div class="flex items-center gap-2 text-sm text-slate-500"><span>Product thinking</span><span class="h-1 w-1 rounded-full bg-primary"></span><time datetime="2026-04-18">April 18, 2026</time></div>
+                                    <h3 class="mt-4 text-xl font-bold leading-snug text-slate-900 transition-colors group-hover:text-secondary">How to turn a product idea into a clear digital roadmap</h3>
+                                    <span class="mt-auto pt-3 inline-flex items-center text-indigo-600 text-xs font-bold transition-all duration-300 ease-in-out shadow-xs gap-1 hover:gap-2 hover:text-indigo-700">READ ARTICLE <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-4 w-4" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 18l6-6l-6-6"></path></svg></span>
+                                </div>
+                            </a>
+                        </article>
+                    </div>
+
+                    <div class="blog-slide">
+                        <article class="blog-card group h-full overflow-hidden rounded-3xl border border-slate-200 bg-white">
+                            <a href="#" class="block h-full" aria-label="Read: Building web applications that stay fast as your business grows">
+                                <div class="relative aspect-[16/9] overflow-hidden bg-slate-100">
+                                    <img src="assets/images/Development.jpg" alt="Developer working on a web application" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy">
+                                    <span class="absolute left-4 top-4 rounded-full bg-white/95 px-3 py-1.5 text-xs font-bold text-secondary shadow-sm backdrop-blur">Engineering</span>
+                                </div>
+                                <div class="flex min-h-[224px] flex-col p-6">
+                                    <div class="flex items-center gap-2 text-sm text-slate-500"><span>Web development</span><span class="h-1 w-1 rounded-full bg-primary"></span><time datetime="2026-04-11">April 11, 2026</time></div>
+                                    <h3 class="mt-4 text-xl font-bold leading-snug text-slate-900 transition-colors group-hover:text-secondary">Building web applications that stay fast as your business grows</h3>
+                                    <span class="mt-auto pt-3 inline-flex items-center text-indigo-600 text-xs font-bold transition-all duration-300 ease-in-out shadow-xs gap-1 hover:gap-2 hover:text-indigo-700">READ ARTICLE <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-4 w-4" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 18l6-6l-6-6"></path></svg></span>
+                                </div>
+                            </a>
+                        </article>
+                    </div>
+
+                    <div class="blog-slide">
+                        <article class="blog-card group h-full overflow-hidden rounded-3xl border border-slate-200 bg-white">
+                            <a href="#" class="block h-full" aria-label="Read: Design decisions that make business software easier to use">
+                                <div class="relative aspect-[16/9] overflow-hidden bg-slate-100">
+                                    <img src="assets/images/UI:UX Design.jpg" alt="Designer creating an intuitive user interface" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy">
+                                    <span class="absolute left-4 top-4 rounded-full bg-white/95 px-3 py-1.5 text-xs font-bold text-secondary shadow-sm backdrop-blur">Design</span>
+                                </div>
+                                <div class="flex min-h-[224px] flex-col p-6">
+                                    <div class="flex items-center gap-2 text-sm text-slate-500"><span>UX design</span><span class="h-1 w-1 rounded-full bg-primary"></span><time datetime="2026-04-04">April 4, 2026</time></div>
+                                    <h3 class="mt-4 text-xl font-bold leading-snug text-slate-900 transition-colors group-hover:text-secondary">Design decisions that make business software easier to use</h3>
+                                    <span class="mt-auto pt-3 inline-flex items-center text-indigo-600 text-xs font-bold transition-all duration-300 ease-in-out shadow-xs gap-1 hover:gap-2 hover:text-indigo-700">READ ARTICLE <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-4 w-4" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 18l6-6l-6-6"></path></svg></span>
+                                </div>
+                            </a>
+                        </article>
+                    </div>
+
+                    <div class="blog-slide">
+                        <article class="blog-card group h-full overflow-hidden rounded-3xl border border-slate-200 bg-white">
+                            <a href="#" class="block h-full" aria-label="Read: Quality assurance practices that protect your product launch">
+                                <div class="relative aspect-[16/9] overflow-hidden bg-slate-100">
+                                    <img src="assets/images/Quality Assurance.jpg" alt="Quality assurance specialist reviewing software" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy">
+                                    <span class="absolute left-4 top-4 rounded-full bg-white/95 px-3 py-1.5 text-xs font-bold text-secondary shadow-sm backdrop-blur">Quality</span>
+                                </div>
+                                <div class="flex min-h-[224px] flex-col p-6">
+                                    <div class="flex items-center gap-2 text-sm text-slate-500"><span>Quality assurance</span><span class="h-1 w-1 rounded-full bg-primary"></span><time datetime="2026-03-28">March 28, 2026</time></div>
+                                    <h3 class="mt-4 text-xl font-bold leading-snug text-slate-900 transition-colors group-hover:text-secondary">Quality assurance practices that protect your product launch</h3>
+                                    <span class="mt-auto pt-3 inline-flex items-center text-indigo-600 text-xs font-bold transition-all duration-300 ease-in-out shadow-xs gap-1 hover:gap-2 hover:text-indigo-700">READ ARTICLE <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-4 w-4" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 18l6-6l-6-6"></path></svg></span>
+                                </div>
+                            </a>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- // Blog -->
+
+    <!-- FAQ -->
+    <section id="faq" aria-labelledby="faq-title" class="relative overflow-hidden bg-[#f7f5f2] py-8 lg:py-16 2xl:py-24">
+        <div class="mx-auto max-w-7xl">
+            <div class="mx-auto max-w-4xl text-center">
+                <span class="inline-block rounded-full border border-white bg-white/50 px-4 py-2.5 text-sm font-bold uppercase tracking-widest shadow backdrop-blur-md">Frequently Asked Questions</span>
+                <h2 id="faq-title" class="mt-5 text-3xl font-bold lg:text-4xl">Everything You Need to Know Before We Build</h2>
+                <p class="mt-3 text-base text-slate-600 lg:text-lg">Here are answers to common questions about working with Miko Software Services.</p>
+            </div>
+
+            <div class="mx-auto mt-8 max-w-4xl space-y-3 lg:mt-10" data-faq-accordion>
+                <article class="faq-item overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-shadow duration-300 hover:shadow-md" data-faq-item>
+                    <h3>
+                        <button id="faq-question-1" class="flex w-full items-center justify-between gap-5 px-5 py-5 text-left text-lg font-bold text-secondary outline-none transition-colors hover:text-primary focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-inset sm:px-6" type="button" aria-expanded="true" aria-controls="faq-answer-1" data-faq-trigger>
+                            <b>What types of software solutions do you develop?</b>
+                            <span class="faq-icon flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary text-2xl font-normal text-white transition-transform duration-300" aria-hidden="true">
+                                <i class="ti ti-chevron-up text-xl"></i>
+                            </span>
+                        </button>
+                    </h3>
+                    <div id="faq-answer-1" class="faq-content overflow-hidden px-5 opacity-100 transition-[max-height,opacity] duration-300 ease-in-out sm:px-6" role="region" aria-labelledby="faq-question-1" data-faq-content>
+                        <p class="border-t border-slate-100 py-5 leading-7 text-slate-600">We build custom web applications, mobile apps, enterprise software, ERP systems, AI-powered tools, business automation platforms and API integrations—each tailored to your business goals.</p>
+                    </div>
+                </article>
+
+                <article class="faq-item overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-shadow duration-300 hover:shadow-md" data-faq-item>
+                    <h3>
+                        <button id="faq-question-2" class="flex w-full items-center justify-between gap-5 px-5 py-5 text-left text-lg font-bold text-secondary outline-none transition-colors hover:text-primary focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-inset sm:px-6" type="button" aria-expanded="false" aria-controls="faq-answer-2" data-faq-trigger>
+                            <span>How long does a software development project take?</span>
+                            <span class="faq-icon flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-100 text-2xl font-normal text-secondary transition-all duration-300" aria-hidden="true">
+                                <i class="ti ti-chevron-down text-xl"></i>
+                            </span>
+                        </button>
+                    </h3>
+                    <div id="faq-answer-2" class="faq-content max-h-0 overflow-hidden px-5 opacity-0 transition-[max-height,opacity] duration-300 ease-in-out sm:px-6" role="region" aria-labelledby="faq-question-2" data-faq-content>
+                        <p class="border-t border-slate-100 py-5 leading-7 text-slate-600">The timeline depends on the scope, integrations and complexity. After the discovery phase, we provide a clear project roadmap with milestones, delivery dates and regular progress updates.</p>
+                    </div>
+                </article>
+
+                <article class="faq-item overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-shadow duration-300 hover:shadow-md" data-faq-item>
+                    <h3>
+                        <button id="faq-question-3" class="flex w-full items-center justify-between gap-5 px-5 py-5 text-left text-lg font-bold text-secondary outline-none transition-colors hover:text-primary focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-inset sm:px-6" type="button" aria-expanded="false" aria-controls="faq-answer-3" data-faq-trigger>
+                            <span>Will I own the source code and intellectual property?</span>
+                            <span class="faq-icon flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-100 text-2xl font-normal text-secondary transition-all duration-300" aria-hidden="true"><i class="ti ti-chevron-down text-xl"></i></span>
+                        </button>
+                    </h3>
+                    <div id="faq-answer-3" class="faq-content max-h-0 overflow-hidden px-5 opacity-0 transition-[max-height,opacity] duration-300 ease-in-out sm:px-6" role="region" aria-labelledby="faq-question-3" data-faq-content>
+                        <p class="border-t border-slate-100 py-5 leading-7 text-slate-600">Yes. Once the project is completed as agreed, you receive ownership of the custom source code and project assets. The exact terms are documented clearly before development begins.</p>
+                    </div>
+                </article>
+
+                <article class="faq-item overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-shadow duration-300 hover:shadow-md" data-faq-item>
+                    <h3>
+                        <button id="faq-question-4" class="flex w-full items-center justify-between gap-5 px-5 py-5 text-left text-lg font-bold text-secondary outline-none transition-colors hover:text-primary focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-inset sm:px-6" type="button" aria-expanded="false" aria-controls="faq-answer-4" data-faq-trigger>
+                            <span>Can you work with our existing systems and internal team?</span>
+                            <span class="faq-icon flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-100 text-2xl font-normal text-secondary transition-all duration-300" aria-hidden="true"><i class="ti ti-chevron-down text-xl"></i></span>
+                        </button>
+                    </h3>
+                    <div id="faq-answer-4" class="faq-content max-h-0 overflow-hidden px-5 opacity-0 transition-[max-height,opacity] duration-300 ease-in-out sm:px-6" role="region" aria-labelledby="faq-question-4" data-faq-content>
+                        <p class="border-t border-slate-100 py-5 leading-7 text-slate-600">Absolutely. We can integrate with your existing software, APIs and databases, and collaborate with your in-house team through an agreed communication and delivery process.</p>
+                    </div>
+                </article>
+
+                <article class="faq-item overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-shadow duration-300 hover:shadow-md" data-faq-item>
+                    <h3>
+                        <button id="faq-question-5" class="flex w-full items-center justify-between gap-5 px-5 py-5 text-left text-lg font-bold text-secondary outline-none transition-colors hover:text-primary focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-inset sm:px-6" type="button" aria-expanded="false" aria-controls="faq-answer-5" data-faq-trigger>
+                            <span>Do you provide support after the product is launched?</span>
+                            <span class="faq-icon flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-100 text-2xl font-normal text-secondary transition-all duration-300" aria-hidden="true"><i class="ti ti-chevron-down text-xl"></i></span>
+                        </button>
+                    </h3>
+                    <div id="faq-answer-5" class="faq-content max-h-0 overflow-hidden px-5 opacity-0 transition-[max-height,opacity] duration-300 ease-in-out sm:px-6" role="region" aria-labelledby="faq-question-5" data-faq-content>
+                        <p class="border-t border-slate-100 py-5 leading-7 text-slate-600">Yes. We offer post-launch maintenance, monitoring, security updates, performance improvements and feature enhancements so your product remains reliable as your business grows.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+    <!-- // FAQ -->
+
+    <!-- Footer -->
+    <footer class="relative overflow-hidden bg-[#171d52] text-white" aria-labelledby="footer-title">
+        <div aria-hidden="true" class="pointer-events-none absolute inset-0 overflow-hidden">
+            <div class="absolute -right-32 -top-32 h-96 w-96 rounded-full bg-tertiary/20 blur-3xl"></div>
+            <div class="absolute -bottom-40 left-1/4 h-80 w-80 rounded-full bg-primary/10 blur-3xl"></div>
+            <div class="absolute inset-x-0 top-0 h-px bg-white/15"></div>
+        </div>
+
+        <div class="relative mx-auto max-w-7xl py-14 sm:py-16 lg:py-20">
+            <div class="grid gap-12 md:grid-cols-2 lg:grid-cols-12 lg:gap-8">
+                <div class="lg:col-span-4">
+                    <a href="index.html" class="inline-flex rounded-lg bg-white px-3 py-2 shadow-sm transition-transform hover:scale-[1.02] focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-secondary" aria-label="Miko Software Services home">
+                        <img src="assets/images/logo.webp" class="h-auto w-28" alt="Miko Software Services LLP">
+                    </a>
+                    <h2 id="footer-title" class="sr-only">Miko Software Services footer</h2>
+                    <p class="mt-5 max-w-sm text-[15px] leading-7 text-white/75">We build reliable web, mobile and AI-powered software that helps ambitious businesses simplify work, serve customers better and scale with confidence.</p>
+
+                    <div class="mt-7">
+                        <p class="text-sm font-bold uppercase tracking-[0.16em] text-white/70">Follow us</p>
+                        <div class="mt-3 flex flex-wrap gap-3">
+                            <a href="https://www.facebook.com/mikosoftwareservices/" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Follow Miko Software Services on Facebook"><i class="ti ti-brand-facebook" aria-hidden="true"></i></a>
+                            <a href="https://www.linkedin.com/company/miko-software-services-llp/" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Follow Miko Software Services on LinkedIn"><i class="ti ti-brand-linkedin" aria-hidden="true"></i></a>
+                            <a href="https://www.instagram.com/mikosoftwareservices/" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Follow Miko Software Services on Instagram"><i class="ti ti-brand-instagram" aria-hidden="true"></i></a>
+                            <a href="https://x.com/mikosoftware" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Follow Miko Software Services on X"><i class="ti ti-brand-x" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <nav class="lg:col-span-2" aria-label="Footer navigation">
+                    <h3 class="text-base font-bold">Main Menu</h3>
+                    <ul class="mt-5 space-y-3 !ml-0">
+                        <li><a href="index.html" class="footer-link">Home</a></li>
+                        <li><a href="#services" class="footer-link">Services</a></li>
+                        <li><a href="#process-section" class="footer-link">Our Process</a></li>
+                        <li><a href="#process" class="footer-link">Industries</a></li>
+                        <li><a href="#faq" class="footer-link">FAQs</a></li>
+                    </ul>
+                </nav>
+
+                <div class="lg:col-span-3">
+                    <h3 class="text-base font-bold">Get in touch</h3>
+                    <ul class="mt-5 space-y-4 text-[15px] text-white/75">
+                        <li>
+                            <a href="tel:+918100226275" class="footer-contact-link">
+                                <span class="footer-contact-icon"><i class="ti ti-phone" aria-hidden="true"></i></span>
+                                <span><strong>Call us</strong><br>+91 81002 26275</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="mailto:contact@mikosoftwareservices.com" class="footer-contact-link">
+                                <span class="footer-contact-icon"><i class="ti ti-mail" aria-hidden="true"></i></span>
+                                <span><strong>Email us</strong><br>contact@mikosoftwareservices.com</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="lg:col-span-3">
+                    <h3 class="text-base font-bold">Our offices</h3>
+                    <address class="mt-5 space-y-5 not-italic text-[15px] leading-6 text-white/75">
+                        <div class="flex gap-3">
+                            <span class="footer-contact-icon mt-0.5 shrink-0"><i class="ti ti-map-pin" aria-hidden="true"></i></span>
+                            <p><strong class="text-white">Head Office</strong><br>LP RM 2/4/1, Ramchandrapur,<br>Howrah, West Bengal 711313</p>
+                        </div>
+                        <div class="flex gap-3">
+                            <span class="footer-contact-icon mt-0.5 shrink-0"><i class="ti ti-building-community" aria-hidden="true"></i></span>
+                            <p><strong class="text-white">Branch Office</strong><br>BG 46/1, Jorakhana, Kestopur,<br>Kolkata 700101</p>
+                        </div>
+                    </address>
+                </div>
+            </div>
+
+            <div class="mt-12 flex flex-col gap-3 border-t border-white/15 pt-6 text-sm text-white/60 sm:mt-16 sm:flex-row sm:items-center sm:justify-between">
+                <p>&copy; 2026 Miko Software Services LLP. All rights reserved.</p>
+                <div class="flex gap-5">
+                    <a href="#" class="footer-link text-sm">Privacy Policy</a>
+                    <a href="#" class="footer-link text-sm">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- // Footer -->
+    
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script src="https://unpkg.com/lenis@1.3.11/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script>
+        // Smooth Scroll (Lenis)
+        if (typeof Lenis !== "undefined") {
+            const lenis = new Lenis({
+                duration: 1.2,
+                smooth: true,
+                direction: 'vertical'
+            });
+
+            function raf(time) {
+                lenis.raf(time);
+                requestAnimationFrame(raf);
+            }
+            requestAnimationFrame(raf);
+        }
+
+        $('.count-slider').slick({
+            dots: false,
+            arrows: false,
+            // prevArrow: '<button type="button" class="slick-prev"><i class="ti ti-arrow-left"></i></button>',
+            // nextArrow: '<button type="button" class="slick-next"><i class="ti ti-arrow-right"></i></button>',
+            autoplay: true,
+            autoplaySpeed: 3000,
+            speed: 700,
+            pauseOnHover: false,
+            cssEase: 'cubic-bezier(0.22,1,0.36,1)'
+        });
+
+        $('.logo-marquee').slick({
+            slidesToShow: 4,
+            slidesToScroll: 1,
+            infinite: true,
+            autoplay: true,
+            autoplaySpeed: 0,
+            speed: 6000,
+            cssEase: 'linear',
+            arrows: false,
+            dots: false,
+            pauseOnHover: false,
+            pauseOnFocus: false,
+            draggable: false,
+            swipe: false,
+            touchMove: false,
+            variableWidth: true,
+            adaptiveHeight: false,
+            rtl: false
+        });
+
+
+        // FAQ accordion: exactly one answer is open at a time.
+        document.addEventListener('DOMContentLoaded', () => {
+            const accordion = document.querySelector('[data-faq-accordion]');
+            if (!accordion) return;
+
+            const items = [...accordion.querySelectorAll('[data-faq-item]')];
+
+            const setItemState = (item, isOpen) => {
+                const button = item.querySelector('[data-faq-trigger]');
+                const content = item.querySelector('[data-faq-content]');
+                const icon = item.querySelector('.faq-icon');
+                const iconElement = icon.querySelector('i');
+
+                button.setAttribute('aria-expanded', String(isOpen));
+
+                content.style.maxHeight = isOpen ? `${content.scrollHeight}px` : '0px';
+
+                content.classList.toggle('opacity-100', isOpen);
+                content.classList.toggle('opacity-0', !isOpen);
+
+                // Tabler Icon
+                iconElement.className = isOpen
+                    ? 'ti ti-chevron-up text-xl leading-none mt-1'
+                    : 'ti ti-chevron-down text-xl leading-none mt-1';
+
+                // Icon Background & Color
+                icon.classList.toggle('bg-primary', isOpen);
+                icon.classList.toggle('text-white', isOpen);
+                icon.classList.toggle('bg-slate-100', !isOpen);
+                icon.classList.toggle('text-secondary', !isOpen);
+            };
+
+            const openItem = (selectedItem) => {
+                items.forEach((item) => {
+                    setItemState(item, item === selectedItem);
+                });
+            };
+
+            items.forEach((item) => {
+                item.querySelector('[data-faq-trigger]').addEventListener('click', () => {
+                    openItem(item);
+                });
+            });
+
+            // First FAQ Open by Default
+            openItem(items[0]);
+
+            // Update Height on Resize
+            window.addEventListener('resize', () => {
+                const activeItem = items.find(
+                    item => item.querySelector('[data-faq-trigger]').getAttribute('aria-expanded') === 'true'
+                );
+
+                if (activeItem) setItemState(activeItem, true);
+            });
+        });
+
+    </script>
+    <script>
+        gsap.registerPlugin(ScrollTrigger);
+    
+        const wrappers = gsap.utils.toArray('#process-section .card-wrapper');
+        const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    
+        wrappers.forEach((wrapper, index) => {
+          const card = wrapper.querySelector('.card');
+          gsap.set(card, { opacity: 1, scale: 1, transformOrigin: 'center center' });
+    
+          // No scroll effects when reduced motion is requested.
+          if (prefersReducedMotion || index === wrappers.length - 1) return;
+    
+          gsap.timeline({
+            scrollTrigger: {
+              trigger: wrapper,
+              start: 'top top',
+              end: 'bottom top',
+              scrub: true,
+              pin: true,
+              pinSpacing: false,
+              invalidateOnRefresh: true
+            }
+          }).to(card, {
+            opacity: 0,
+            scale: 0.6,
+            ease: 'none'
+          }, 0);
+        });
+    
+        // Refresh positions if fonts finish loading and after page load.
+        window.addEventListener('load', () => ScrollTrigger.refresh());
+    </script>
+    <script>
+        window.addEventListener("load", () => {
+          if (!window.gsap || !window.ScrollTrigger) {
+            console.error("GSAP and ScrollTrigger are required for the pinned animation.");
+            return;
+          }
+    
+          gsap.registerPlugin(ScrollTrigger);
+    
+          const section = document.querySelector("#process");
+          const stage = section.querySelector("[data-process-pin]");
+          const viewport = section.querySelector("[data-process-viewport]");
+          const track = section.querySelector("[data-process-track]");
+          const progress = section.querySelector("[data-process-progress]");
+          const steps = gsap.utils.toArray("#process [data-step]");
+    
+          // Includes the width outside the visible viewport.
+          const travel = () => Math.max(0, track.scrollWidth - viewport.clientWidth);
+          const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+          let timeline;
+    
+          function setup() {
+            if (timeline) {
+              timeline.scrollTrigger.kill();
+              timeline.kill();
+              timeline = null;
+            }
+            gsap.killTweensOf(track);
+            gsap.set(track, { x: 0 });
+            gsap.set(progress, { scaleX: 0 });
+    
+            if (reduceMotion.matches || travel() < 2) {
+              // No pinning for reduced-motion users. Cards remain swipeable.
+              viewport.classList.remove("overflow-hidden");
+              viewport.classList.add("overflow-x-auto");
+              gsap.set(progress, { scaleX: 1 });
+              return;
+            }
+            viewport.classList.add("overflow-hidden");
+            viewport.classList.remove("overflow-x-auto");
+    
+            timeline = gsap.timeline({
+              defaults: { ease: "none" },
+              scrollTrigger: {
+                trigger: stage,
+                start: "top top",
+                end: () => "+=" + Math.max(window.innerHeight * 0.8, travel() * 1.45),
+                scrub: 0.8,
+                pin: true,
+                pinSpacing: true,
+                anticipatePin: 1,
+                invalidateOnRefresh: true,
+                onUpdate: (self) => {
+                  gsap.set(progress, { scaleX: self.progress });
+                  const current = Math.round(self.progress * (steps.length - 1));
+                  steps.forEach((step, index) => {
+                    step.setAttribute("aria-current", index === current ? "step" : "false");
+                  });
+                }
+              }
+            });
+            timeline.to(track, { x: () => -travel() }, 0);
+            ScrollTrigger.refresh();
+          }
+    
+          // Initial entrance is separate from scroll-controlled horizontal movement.
+          if (!reduceMotion.matches) {
+            gsap.from("#process [data-reveal]", {
+              y: 16,
+              autoAlpha: 0,
+              duration: 0.65,
+              stagger: 0.08,
+              ease: "power2.out",
+              scrollTrigger: { trigger: section, start: "top 80%", once: true }
+            });
+          }
+    
+          setup();
+          // Rebuild safely when breakpoint-dependent widths change.
+          let lastWidth = window.innerWidth;
+          window.addEventListener("resize", () => {
+            if (window.innerWidth !== lastWidth) {
+              lastWidth = window.innerWidth;
+              setup();
+            }
+          });
+          reduceMotion.addEventListener("change", setup);
+        });
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+        
+            const tabs = document.querySelectorAll('.tech-tab');
+            const panels = document.querySelectorAll('.tech-panel');
+        
+            tabs.forEach(tab => {
+                tab.addEventListener('click', function () {
+        
+                    const target = this.dataset.tab;
+        
+                    // Reset all tabs
+                    tabs.forEach(item => {
+                        item.classList.remove('bg-primary', 'text-white', 'border-primary', 'active-tab');
+                        item.classList.add('text-gray-500', 'border-gray-300');
+                    });
+        
+                    // Activate clicked tab
+                    this.classList.add('bg-primary', 'text-white', 'border-primary', 'active-tab');
+                    this.classList.remove('text-gray-500', 'border-gray-300');
+        
+                    // Show selected panel
+                    panels.forEach(panel => {
+                        panel.classList.add('hidden');
+                        panel.classList.remove('flex');
+                    });
+        
+                    const activePanel = document.getElementById(target);
+        
+                    if (activePanel) {
+                        activePanel.classList.remove('hidden');
+                        activePanel.classList.add('flex');
+                    }
+                });
+            });
+        
+        });
+    </script>
+    <script>
+        $(function () {
+          const $slider = $('#testimonialsSlider');
+    
+          function updateSideClasses() {
+            // Assign direction-specific rotations, including Slick's cloned slides.
+            $slider.find('.slick-slide').removeClass('is-prev is-next');
+            const $center = $slider.find('.slick-slide.slick-center');
+            $center.prev('.slick-slide').addClass('is-prev');
+            $center.next('.slick-slide').addClass('is-next');
+          }
+    
+          $slider.on('init reInit afterChange', updateSideClasses);
+          $slider.slick({
+            slidesToShow: 1,
+            slidesToScroll: 1,
+            centerMode: true,
+            centerPadding: '33%',
+            initialSlide: 1,            // Rina is centered initially
+            infinite: true,
+            speed: 650,
+            cssEase: 'cubic-bezier(0.22, 1, 0.36, 1)',
+            arrows: false,
+            dots: true,
+            appendDots: $('#testimonialDots'),
+            customPaging: function (slider, i) {
+              return '<button type="button" aria-label="Go to testimonial ' + (i + 1) + '"></button>';
+            },
+            adaptiveHeight: false,
+            swipeToSlide: true,
+            touchThreshold: 10,
+            autoplay: false,
+            accessibility: true,
+            responsive: [
+              { breakpoint: 1024, settings: { centerPadding: '24%' } },
+              { breakpoint: 640, settings: { centerPadding: '7%' } }
+            ]
+          });
+    
+          $('#testimonialPrev').on('click', function () { $slider.slick('slickPrev'); });
+          $('#testimonialNext').on('click', function () { $slider.slick('slickNext'); });
+        });
+    </script>
+    <script>
+        $(function () {
+          const $blogSlider = $('#blogSlider');
+          if (!$blogSlider.length) return;
+
+          $blogSlider.slick({
+            slidesToShow: 3,
+            slidesToScroll: 1,
+            infinite: false,
+            speed: 550,
+            cssEase: 'cubic-bezier(0.22, 1, 0.36, 1)',
+            arrows: true,
+            prevArrow: $('#blogPrev'),
+            nextArrow: $('#blogNext'),
+            dots: false,
+            adaptiveHeight: false,
+            swipeToSlide: true,
+            touchThreshold: 10,
+            accessibility: true,
+            responsive: [
+              { breakpoint: 1024, settings: { slidesToShow: 2 } },
+              { breakpoint: 640, settings: { slidesToShow: 1 } }
+            ]
+          });
+        });
+    </script>
+</body>
+</html>
