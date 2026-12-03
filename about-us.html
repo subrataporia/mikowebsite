@@ -282,8 +282,7 @@
         </div>
     </nav>
 
-
-    <section data-about-scroll-section class="relative bg-white px-5 py-10 sm:px-8 lg:px-12 lg:py-14 2xl:px-20 2xl:py-16 !pb-[20vh]">
+    <section class="relative bg-white px-5 py-10 sm:px-8 lg:px-12 lg:py-14 2xl:px-20 2xl:py-16 !pb-[30vh]">
         <div class="max-w-2xl mx-auto text-center mb-8">
             <h1 class="text-[2.5rem] font-bold leading-none tracking-[-0.07em] sm:text-6xl lg:text-[4rem]">Built by people who've solved this before</h1>
             <p class="mt-5 text-[1.18rem] leading-[1.45] tracking-[-0.025em] text-gray-600 sm:text-[1.3rem]">
@@ -303,16 +302,18 @@
                 </div>
             </article>
 
-            <div class="relative flex aspect-video items-center justify-center overflow-visible rounded-lg bg-[#203641] xl:rounded-xl">
-                <div class="circle-image-wrapper" data-scroll-video>
-                    <video class="w-full h-full object-cover" autoplay muted loop playsinline>
+            <section class="about-hero-section">
+                <div class="circle-image-wrapper">
+                    <video class="w-full h-full object-cover rounded-lg" autoplay muted loop playsinline>
                         <source src="assets/images/about-3.mp4" type="video/mp4">
                     </video>
                 </div>
-            </div>
+            </section>
 
             <article class="relative flex aspect-[3/4] flex-col justify-between overflow-hidden rounded-lg bg-[#102938] p-8 text-white sm:p-9 xl:rounded-xl xl:p-8 2xl:p-9">
-                <img class="absolute inset-0 h-full w-full object-cover opacity-55" src="assets/images/about-2.webp" alt="Abstract blue glass sculpture">
+                <img class="absolute inset-0 h-full w-full object-cover opacity-55"
+                    src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1200&q=85"
+                    alt="A software team collaborating around a table" loading="lazy" referrerpolicy="no-referrer">
                 <!-- <div class="absolute inset-0 bg-[linear-gradient(180deg,rgba(5,24,38,.65)_0%,rgba(10,39,53,.8)_54%,rgba(11,39,53,.98)_100%)]"></div> -->
                 <h2 class="relative z-10 text-[2.15rem] leading-none tracking-[-0.07em] sm:text-5xl xl:text-[2.5rem]">Our Experience</h2>
                 <div class="relative z-10 space-y-8">
@@ -328,6 +329,245 @@
             </article>
         </div>
     </section>
+
+    <!-- Core Values -->
+    <section class="value-section relative overflow-hidden bg-white py-16 sm:py-20 lg:py-24 z-20" aria-labelledby="value-title">
+        <div class="mx-auto max-w-7xl">
+            <div class="flex flex-col gap-7 lg:flex-row lg:items-end lg:justify-between">
+                <div class="max-w-2xl">
+                    <span class="inline-block rounded-full border border-[#d9e6ec] bg-[#f2f8fb] px-4 py-2 text-sm font-bold uppercase tracking-widest text-secondary">Our Core Values</span>
+                    <h2 id="value-title" class="mt-5 text-3xl font-bold leading-tight text-slate-900 lg:text-4xl">The core values behind our work</h2>
+                </div>
+
+                <div class="flex items-center gap-3">
+                    <button id="valuePrev" type="button" class="value-nav flex h-11 w-11 items-center justify-center rounded-full border border-slate-300 bg-white text-slate-900 transition-all hover:border-secondary hover:bg-secondary hover:text-white" aria-label="Previous articles">
+                        <i class="ti ti-arrow-left text-xl" aria-hidden="true"></i>
+                    </button>
+                    <button id="valueNext" type="button" class="value-nav flex h-11 w-11 items-center justify-center rounded-full bg-secondary text-white shadow-sm transition-all hover:bg-primary" aria-label="Next articles">
+                        <i class="ti ti-arrow-right text-xl" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="mt-6 sm:mt-8" role="region" aria-roledescription="carousel" aria-label="Latest articles">
+                <div id="valueSlider" class="-mx-2">
+                    <div class="mx-2">
+                        <article class="overflow-hidden rounded-xl border border-slate-100 bg-[#fbfdff] bg-[url('assets/images/value_bg.png')] bg-cover bg-center p-6 sm:p-8">
+                            <div class="flex flex-col items-start gap-5 sm:flex-row sm:items-center sm:gap-8">
+                                <div class="flex h-24 w-24 shrink-0 items-center justify-center rounded-full bg-white shadow-[24px_24px_50px_rgba(0,102,217,0.12)]">
+                                    <img src="assets/images/about_ico_1.svg" alt="Innovation" class="h-14 w-14 object-cover">
+                                </div>
+                                <div>
+                                    <h2 id="innovation-title" class="text-2xl font-extrabold text-slate-950 sm:text-3xl">Innovation</h2>
+                                    <p class="font-normal text-slate-600 sm:text-xl">Core Value</p>
+                                </div>
+                            </div>
+                            <p class="mt-8 leading-[1.5] text-slate-600 sm:mt-10">
+                                Exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur.
+                            </p>
+                        </article>
+                    </div>
+
+                    <div class="mx-2">
+                        <article class="overflow-hidden rounded-xl border border-slate-100 bg-[#fbfdff] bg-[url('assets/images/value_bg.png')] bg-cover bg-center p-6 sm:p-8">
+                            <div class="flex flex-col items-start gap-5 sm:flex-row sm:items-center sm:gap-8">
+                                <div class="flex h-24 w-24 shrink-0 items-center justify-center rounded-full bg-white shadow-[24px_24px_50px_rgba(0,102,217,0.12)]">
+                                    <img src="assets/images/about_ico_2.svg" alt="Commitment" class="h-14 w-14 object-cover">
+                                </div>
+                                <div>
+                                    <h2 id="Commitment-title" class="text-2xl font-extrabold text-slate-950 sm:text-3xl">Commitment</h2>
+                                    <p class="font-normal text-slate-600 sm:text-xl">Core Value</p>
+                                </div>
+                            </div>
+                            <p class="mt-8 leading-[1.5] text-slate-600 sm:mt-10">
+                                Exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur.
+                            </p>
+                        </article>
+                    </div>
+
+                    <div class="mx-2">
+                        <article class="overflow-hidden rounded-xl border border-slate-100 bg-[#fbfdff] bg-[url('assets/images/value_bg.png')] bg-cover bg-center p-6 sm:p-8">
+                            <div class="flex flex-col items-start gap-5 sm:flex-row sm:items-center sm:gap-8">
+                                <div class="flex h-24 w-24 shrink-0 items-center justify-center rounded-full bg-white shadow-[24px_24px_50px_rgba(0,102,217,0.12)]">
+                                    <img src="assets/images/about_ico_3.svg" alt="Accountability" class="h-14 w-14 object-cover">
+                                </div>
+                                <div>
+                                    <h2 id="Accountability-title" class="text-2xl font-extrabold text-slate-950 sm:text-3xl">Accountability</h2>
+                                    <p class="font-normal text-slate-600 sm:text-xl">Core Value</p>
+                                </div>
+                            </div>
+                            <p class="mt-8 leading-[1.5] text-slate-600 sm:mt-10">
+                                Exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur.
+                            </p>
+                        </article>
+                    </div>
+
+                    <div class="mx-2">
+                        <article class="overflow-hidden rounded-xl border border-slate-100 bg-[#fbfdff] bg-[url('assets/images/value_bg.png')] bg-cover bg-center p-6 sm:p-8">
+                            <div class="flex flex-col items-start gap-5 sm:flex-row sm:items-center sm:gap-8">
+                                <div class="flex h-24 w-24 shrink-0 items-center justify-center rounded-full bg-white shadow-[24px_24px_50px_rgba(0,102,217,0.12)]">
+                                    <img src="assets/images/about_ico_4.svg" alt="Team Work" class="h-14 w-14 object-cover">
+                                </div>
+                                <div>
+                                    <h2 id="Team-Work-title" class="text-2xl font-extrabold text-slate-950 sm:text-3xl">Team Work</h2>
+                                    <p class="font-normal text-slate-600 sm:text-xl">Core Value</p>
+                                </div>
+                            </div>
+                            <p class="mt-8 leading-[1.5] text-slate-600 sm:mt-10">
+                                Exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur.
+                            </p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- // Core Values -->
+
+    <!-- Mission & Vision -->
+    <section class="relative bg-slate-50 py-16 sm:py-20 lg:py-24 space-y-16 sm:space-y-20 lg:space-y-24">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 gap-8 md:grid-cols-2 items-center">
+            <img src="assets/images/about_img_4.webp"
+                alt="Financial analytics dashboard representing our mission" loading="lazy" referrerpolicy="no-referrer"
+                class="w-full rounded-lg shadow-lg transition-transform duration-500 ease-in-out hover:scale-105">
+            <div class="px-5 sm:px-8 lg:px-12 2xl:px-20 space-y-4">
+                <span class="inline-block rounded-full border border-[#d9e6ec] bg-[#f2f8fb] px-4 py-2 text-sm font-bold tracking-widest text-secondary">Our Mission</span>
+                <h2 class="text-3xl font-bold leading-tight text-slate-900 lg:text-4xl">Making finance simple for every business</h2>
+                <p>
+                    Our mission is to simplify financial management through smart technology automation and real-time.
+                </p>
+                <p>
+                    We make financial management simpler smarter, and more efficient—using intelligent technology powerful automation and real-time insights.
+                </p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto grid grid-cols-1 gap-8 md:grid-cols-2 items-center">
+            <div class="px-5 sm:px-8 lg:px-12 2xl:px-20 space-y-4">
+                <span class="inline-block rounded-full border border-[#d9e6ec] bg-[#f2f8fb] px-4 py-2 text-sm font-bold tracking-widest text-secondary">Our Vision</span>
+                <h2 class="text-3xl font-bold leading-tight text-slate-900 lg:text-4xl">Building a smarter future for business</h2>
+                <p>
+                    Our vision is to create a world where financial management is seamless, efficient, and accessible to every business.
+                </p>
+                <p>
+                    We make financial management simpler smarter, and more efficient—using intelligent technology powerful automation and real-time insights.
+                </p>
+            </div>
+            <img src="assets/images/about_img_5.webp" alt="Our Vision" class="w-full rounded-lg shadow-lg transition-transform duration-500 ease-in-out hover:scale-105">
+        </div>
+    </section>
+    <!-- // Mission & Vision -->
+
+    <!-- Company Timeline -->
+    <section id="process" aria-labelledby="process-title" class="relative text-black">
+        <!-- <video class="absolute inset-0 w-full h-full object-cover -z-10" autoplay muted loop playsinline preload="auto">
+            <source src="assets/images/industry_bg.mp4" type="video/mp4">
+        </video> -->
+        <!-- This stage is pinned by GSAP while the cards move horizontally -->
+        <div data-process-pin class="flex flex-col justify-center overflow-hidden py-8 lg:py-16 2xl:py-24">
+    
+            <!-- Heading / CTA -->
+            <div class="mx-auto grid w-full max-w-7xl gap-5 lg:grid-cols-[1.25fr_0.75fr] lg:items-end lg:gap-12">
+                <div>
+                    <p data-reveal class="inline-block uppercase tracking-widest font-bold bg-white/30 backdrop-blur-md text-sm rounded-full px-4 py-2.5 border border-white shadow mb-4">Industries We Serve</p>
+                    <h2 id="process-title" data-reveal class="max-w-[680px] text-3xl lg:text-4xl font-bold">Building Innovation Since 2021</h2>
+                </div>
+                <div data-reveal>
+                    <p class="text-sm leading-6 text-slate-600 sm:text-[15px] sm:leading-6">
+                        Every milestone reflects our commitment to delivering innovative digital solutions and long-term client success.
+                    </p>
+                </div>
+            </div>
+    
+            <!-- Scroll progress -->
+            <!-- <div class="mx-auto mt-4 w-full max-w-7xl sm:mt-6 lg:mt-8">
+                <div class="h-px w-full overflow-hidden bg-[#DCE0E6]">
+                    <div data-process-progress class="h-full w-full origin-left scale-x-0 bg-primary"></div>
+                </div>
+                <div class="mt-2 flex items-center justify-between text-[10px] font-medium uppercase tracking-[0.15em] text-primary">
+                    <span>01 / Discover</span><span>06 / Launch</span>
+                </div>
+            </div> -->
+    
+            <!-- Horizontal cards viewport -->
+            <div data-process-viewport class="mt-5 w-full overflow-hidden sm:mt-12 lg:mt-14">
+                <ol data-process-track class="flex w-max list-none gap-3 pl-5 pr-5 sm:gap-5 sm:pl-8 sm:pr-8 lg:gap-6 lg:pl-[max(2rem,calc((100vw-80rem)/2))] lg:pr-8">
+                    <li data-step class="w-[min(84vw,350px)] shrink-0 sm:w-[380px] lg:w-[410px]">
+                        <article class="flex min-h-[clamp(205px,43svh,300px)] flex-col rounded-2xl bg-white p-5 sm:p-7 shadow relative my-3">
+                            <div class="timeline-year text-xl font-bold tracking-[0.12em] text-white absolute z-10 -top-3 left-1/2 -translate-x-1/2 px-2 py-0.5 bg-primary">2021</div>
+                            <div class="mb-6">
+                                <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=800&h=500&q=85"
+                                    alt="A team discussing ideas around a table" loading="lazy" referrerpolicy="no-referrer"
+                                    class="h-full w-full rounded-lg object-cover">
+                            </div>
+                            <h3 class="mb-3 text-xl sm:text-2xl font-semibold leading-tight text-slate-950">Company Founded</h3>
+                            <p class="text-base leading-7 text-slate-600 sm:text-md">Miko Software Services LLP was established with a vision to build scalable digital solutions.</p>
+                        </article>
+                    </li>
+                    <li data-step class="w-[min(84vw,350px)] shrink-0 sm:w-[380px] lg:w-[410px]">
+                        <article class="flex min-h-[clamp(205px,43svh,300px)] flex-col rounded-2xl bg-white p-5 sm:p-7 shadow relative my-3">
+                            <div class="timeline-year text-xl font-bold tracking-[0.12em] text-white absolute z-10 -top-3 left-1/2 -translate-x-1/2 px-2 py-0.5 bg-primary">2022</div>
+                            <div class="mb-6">
+                                <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=800&h=500&q=85"
+                                    alt="Software code on a computer screen" loading="lazy" referrerpolicy="no-referrer"
+                                    class="h-full w-full rounded-lg object-cover">
+                            </div>
+                            <h3 class="mb-3 text-xl sm:text-2xl font-bold leading-tight text-slate-950">50+ Projects Delivered</h3>
+                            <p class="text-base leading-6 text-slate-600 sm:text-md">Successfully completed software, website and mobile application projects across multiple industries.</p>
+                        </article>
+                    </li>
+                    <li data-step class="w-[min(84vw,350px)] shrink-0 sm:w-[380px] lg:w-[410px]">
+                        <article class="flex min-h-[clamp(205px,43svh,300px)] flex-col rounded-2xl bg-white p-5 sm:p-7 shadow relative my-3">
+                            <div class="timeline-year text-xl font-bold tracking-[0.12em] text-white absolute z-10 -top-3 left-1/2 -translate-x-1/2 px-2 py-0.5 bg-primary">2023</div>
+                            <div class="mb-6">
+                                <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&h=500&q=85"
+                                    alt="Server racks representing cloud and enterprise technology" loading="lazy" referrerpolicy="no-referrer"
+                                    class="h-full w-full rounded-lg object-cover">
+                            </div>
+                            <h3 class="mb-3 text-xl sm:text-2xl font-bold leading-tight text-slate-950">Business Expansion</h3>
+                            <p class="text-base leading-6 text-slate-600 sm:text-md">Expanded our services into AI, Cloud Solutions and Enterprise Software.</p>
+                        </article>
+                    </li>
+                    <li data-step class="w-[min(84vw,350px)] shrink-0 sm:w-[380px] lg:w-[410px]">
+                        <article class="flex min-h-[clamp(205px,43svh,300px)] flex-col rounded-2xl bg-white p-5 sm:p-7 shadow relative my-3">
+                            <div class="timeline-year text-xl font-bold tracking-[0.12em] text-white absolute z-10 -top-3 left-1/2 -translate-x-1/2 px-2 py-0.5 bg-primary">2024</div>
+                            <div class="mb-6">
+                                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&h=500&q=85"
+                                    alt="Colleagues collaborating around a table" loading="lazy" referrerpolicy="no-referrer"
+                                    class="h-full w-full rounded-lg object-cover">
+                            </div>
+                            <h3 class="mb-3 text-xl sm:text-2xl font-bold leading-tight text-slate-950">Growing Team</h3>
+                            <p class="text-base leading-6 text-slate-600 sm:text-md">Expanded our engineering, UI/UX and QA teams to support larger enterprise clients.</p>
+                        </article>
+                    </li>
+                    <li data-step class="w-[min(84vw,350px)] shrink-0 sm:w-[380px] lg:w-[410px]">
+                        <article class="flex min-h-[clamp(205px,43svh,300px)] flex-col rounded-2xl bg-white p-5 sm:p-7 shadow relative my-3">
+                            <div class="timeline-year text-xl font-bold tracking-[0.12em] text-white absolute z-10 -top-3 left-1/2 -translate-x-1/2 px-2 py-0.5 bg-primary">2025</div>
+                            <div class="mb-6">
+                                <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&h=500&q=85"
+                                    alt="Business partners shaking hands" loading="lazy" referrerpolicy="no-referrer"
+                                    class="h-full w-full rounded-lg object-cover">
+                            </div>
+                            <h3 class="mb-3 text-xl sm:text-2xl font-bold leading-tight text-slate-950">100+ Happy Clients</h3>
+                            <p class="text-base leading-6 text-slate-600 sm:text-md">Crossed the milestone of serving more than one hundred businesses worldwide.</p>
+                        </article>
+                    </li>
+                    <li data-step class="w-[min(84vw,350px)] shrink-0 sm:w-[380px] lg:w-[410px]">
+                        <article class="flex min-h-[clamp(205px,43svh,300px)] flex-col rounded-2xl bg-white p-5 sm:p-7 shadow relative my-3">
+                            <div class="timeline-year text-xl font-bold tracking-[0.12em] text-white absolute z-10 -top-3 left-1/2 -translate-x-1/2 px-2 py-0.5 bg-primary">2026</div>
+                            <div class="mb-6">
+                                <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&h=500&q=85"
+                                    alt="Abstract illustration representing artificial intelligence" loading="lazy" referrerpolicy="no-referrer"
+                                    class="h-full w-full rounded-lg object-cover">
+                            </div>
+                            <h3 class="mb-3 text-xl sm:text-2xl font-bold leading-tight text-slate-950">Future Ready</h3>
+                            <p class="text-base leading-6 text-slate-600 sm:text-md">Focused on AI-driven software, automation and enterprise digital transformation.</p>
+                        </article>
+                    </li>
+                </ol>
+            </div>
+        </div>
+    </section>
+    <!-- // Company Timeline -->
 
 
     <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
@@ -351,38 +591,32 @@
         }
 
         // Expand the center video to fill the viewport while scrolling.
-        if (typeof gsap !== "undefined" && typeof ScrollTrigger !== "undefined") {
-            gsap.registerPlugin(ScrollTrigger);
+         gsap.registerPlugin(ScrollTrigger);
 
-            const aboutSection = document.querySelector('[data-about-scroll-section]');
-            const scrollVideo = document.querySelector('[data-scroll-video]');
-
-            if (aboutSection && scrollVideo) {
-                gsap.fromTo(scrollVideo,
-                    { scale: 1, borderRadius: '10px' },
-                    {
-                        scale: 1,
-                        width: '100vw',
-                        height: '100vh',
-                        top: '50%',
-                        left: '50%',
-                        xPercent: -50,
-                        yPercent: -50,
-                        zIndex: 600,
-                        borderRadius: '0px',
-                        ease: 'none',
-                        scrollTrigger: {
-                            trigger: aboutSection,
-                            start: 'top top',
-                            end: '+=60%',
-                            pin: true,
-                            scrub: true,
-                            anticipatePin: 1
-                        }
-                    }
-                );
+            // Timeline toiri kora holo
+            const tl = gsap.timeline({
+            scrollTrigger: {
+                trigger: ".hero-section",
+                start: "top top",      // Jokhon section-ta screen-er top-e asbe
+                end: "+=100%",         // Koto-ta scroll porjonto animation cholbe
+                scrub: 1,              // Scroll-er sathe smooth sync korar jonno
+                pin: true,             // Section-take screen-e atke rakhbe
             }
-        }
+            });
+
+            // Circle image-take boro kore full screen kora
+            tl.to(".circle-image-wrapper", {
+            width: "100vw",
+            height: "100vh",
+            borderRadius: "0%",
+            ease: "power2.inOut"
+            }, 0)
+            // Sathe text-take ektu choto ar fade out kora (optional)
+            .to(".center-text", {
+            scale: 0.8,
+            opacity: 0,
+            ease: "power2.inOut"
+            }, 0);
 
         $('.logo-marquee').slick({
             slidesToShow: 4,
@@ -462,6 +696,121 @@
             });
         });
 
+    </script>
+    <script>
+        $(function () {
+          const $valueSlider = $('#valueSlider');
+          if (!$valueSlider.length) return;
+
+          $valueSlider.slick({
+            slidesToShow: 3,
+            slidesToScroll: 1,
+            infinite: false,
+            speed: 550,
+            cssEase: 'cubic-bezier(0.22, 1, 0.36, 1)',
+            arrows: true,
+            prevArrow: $('#valuePrev'),
+            nextArrow: $('#valueNext'),
+            dots: false,
+            adaptiveHeight: false,
+            swipeToSlide: true,
+            touchThreshold: 10,
+            accessibility: true,
+            responsive: [
+              { breakpoint: 1024, settings: { slidesToShow: 2 } },
+              { breakpoint: 640, settings: { slidesToShow: 1 } }
+            ]
+          });
+        });
+    </script>
+    <script>
+        window.addEventListener("load", () => {
+          if (!window.gsap || !window.ScrollTrigger) {
+            console.error("GSAP and ScrollTrigger are required for the pinned animation.");
+            return;
+          }
+    
+          gsap.registerPlugin(ScrollTrigger);
+    
+          const section = document.querySelector("#process");
+          const stage = section.querySelector("[data-process-pin]");
+          const viewport = section.querySelector("[data-process-viewport]");
+          const track = section.querySelector("[data-process-track]");
+          const progress = section.querySelector("[data-process-progress]");
+          const steps = gsap.utils.toArray("#process [data-step]");
+    
+          // Includes the width outside the visible viewport.
+          const travel = () => Math.max(0, track.scrollWidth - viewport.clientWidth);
+          const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+          let timeline;
+    
+          function setup() {
+            if (timeline) {
+              timeline.scrollTrigger.kill();
+              timeline.kill();
+              timeline = null;
+            }
+            gsap.killTweensOf(track);
+            gsap.set(track, { x: 0 });
+            gsap.set(progress, { scaleX: 0 });
+    
+            if (reduceMotion.matches || travel() < 2) {
+              // No pinning for reduced-motion users. Cards remain swipeable.
+              viewport.classList.remove("overflow-hidden");
+              viewport.classList.add("overflow-x-auto");
+              gsap.set(progress, { scaleX: 1 });
+              return;
+            }
+            viewport.classList.add("overflow-hidden");
+            viewport.classList.remove("overflow-x-auto");
+    
+            timeline = gsap.timeline({
+              defaults: { ease: "none" },
+              scrollTrigger: {
+                trigger: stage,
+                start: "top top",
+                end: () => "+=" + Math.max(window.innerHeight * 0.8, travel() * 1.45),
+                scrub: 0.8,
+                pin: true,
+                pinSpacing: true,
+                anticipatePin: 1,
+                invalidateOnRefresh: true,
+                onUpdate: (self) => {
+                  gsap.set(progress, { scaleX: self.progress });
+                  const current = Math.round(self.progress * (steps.length - 1));
+                  steps.forEach((step, index) => {
+                    step.setAttribute("aria-current", index === current ? "step" : "false");
+                  });
+                }
+              }
+            });
+            timeline.to(track, { x: () => -travel() }, 0);
+            ScrollTrigger.refresh();
+          }
+    
+          // Initial entrance is separate from scroll-controlled horizontal movement.
+          if (!reduceMotion.matches) {
+            gsap.from("#process [data-reveal]", {
+              y: 16,
+              autoAlpha: 0,
+              duration: 0.65,
+              stagger: 0.08,
+              ease: "power2.out",
+              scrollTrigger: { trigger: section, start: "top 80%", once: true }
+            });
+          }
+    
+          setup();
+          // Rebuild safely when breakpoint-dependent widths change.
+          let lastWidth = window.innerWidth;
+          window.addEventListener("resize", () => {
+            if (window.innerWidth !== lastWidth) {
+              lastWidth = window.innerWidth;
+              setup();
+            }
+          });
+          reduceMotion.addEventListener("change", setup);
+        });
     </script>
 </body>
 
