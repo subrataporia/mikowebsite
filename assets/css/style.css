@@ -540,3 +540,92 @@ address strong {
   right: -12px;
   border-right: 12px solid transparent;
 }
+
+
+.testimonial-showcase-slider .slick-list,
+  .testimonial-showcase-slider .slick-track,
+  .testimonial-showcase-slider .slick-slide,
+  .testimonial-showcase-slider .slick-slide>div {
+      height: 100%;
+  }
+
+  .testimonial-showcase-slider .slick-track {
+      display: flex;
+  }
+
+  .testimonial-showcase-slider .slick-slide {
+      outline: none;
+  }
+
+  @media (max-width: 1023px) {
+      .testimonial-showcase-slider .testimonial-showcase-card {
+          min-height: 590px;
+      }
+  }
+
+  @media (max-width: 639px) {
+      .testimonial-showcase-slider .testimonial-showcase-card {
+          min-height: 520px;
+      }
+  }
+
+/* Why Choose Us cards */
+.why-choose-slider {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+}
+
+.why-choose-slider::-webkit-scrollbar {
+  display: none;
+}
+
+.why-choose-slider:focus-visible {
+  outline: 2px solid var(--secondary-color);
+  outline-offset: 4px;
+}
+
+.why-choose-track {
+  display: flex;
+  width: max-content;
+}
+
+.why-choose-group {
+  display: flex;
+  flex: none;
+  align-items: stretch;
+}
+
+.why-choose-group > div {
+  flex: 0 0 auto;
+}
+
+.why-choose-slider .why-choose-card {
+  height: 100%;
+}
+
+.why-choose-slider.is-animated .why-choose-track {
+  animation: why-choose-scroll 36s linear infinite;
+}
+
+.why-choose-slider:hover .why-choose-track,
+.why-choose-slider:focus-within .why-choose-track,
+.why-choose-slider.is-touching .why-choose-track {
+  animation-play-state: paused;
+}
+
+@keyframes why-choose-scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .why-choose-slider.is-animated .why-choose-track {
+    animation: none;
+  }
+
+  .why-choose-slider [data-marquee-clone] {
+    display: none;
+  }
+}
